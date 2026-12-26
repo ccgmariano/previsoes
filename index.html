@@ -23,6 +23,9 @@
       --acum-bg: rgba(63, 185, 80, 0.12);
       --norm: #e3b341;
       --norm-bg: rgba(227, 179, 65, 0.12);
+      --cargo-bg: rgba(163, 113, 247, 0.12);
+      --cargo-border: rgba(163, 113, 247, 0.35);
+      --cargo-text: #c9a7ff;
       --blank: #6d7a8c;
       --ship-atracado: #3fb950;
       --ship-navegando: #58a6ff;
@@ -46,7 +49,7 @@
     }
 
     .container {
-      max-width: 1040px;
+      max-width: 1080px;
       margin: 0 auto;
     }
 
@@ -142,7 +145,7 @@
 
     .card-head {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 8px;
       margin-bottom: 10px;
@@ -154,7 +157,7 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 6px 8px;
+      gap: 6px 7px;
       min-width: 0;
     }
 
@@ -177,14 +180,26 @@
       letter-spacing: -0.01em;
     }
 
+    .cargo-tag {
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--cargo-text);
+      background: var(--cargo-bg);
+      border: 1px solid var(--cargo-border);
+      border-radius: 6px;
+      padding: 1px 7px;
+      white-space: nowrap;
+    }
+
     .faina-tag {
-      font-size: 0.75rem;
+      font-size: 0.73rem;
       font-weight: 600;
       color: var(--muted);
       background: var(--surface-2);
       border: 1px solid var(--border);
       border-radius: 6px;
       padding: 1px 6px;
+      white-space: nowrap;
     }
 
     .hab-badge {
@@ -321,6 +336,13 @@
       vertical-align: middle;
     }
 
+    .vessel-cell {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
     /* Arrivals Cards (mobile-first) */
     .arrivals {
       display: flex;
@@ -410,8 +432,12 @@
       padding-left: 2px;
     }
 
+    .note:empty {
+      display: none;
+    }
+
     /* Desktop enhancements */
-    @media (min-width: 820px) {
+    @media (min-width: 860px) {
       body {
         padding: 28px 24px 52px;
       }
@@ -479,7 +505,7 @@
           <thead>
             <tr>
               <th>Período</th>
-              <th>Navio (Faina)</th>
+              <th>Navio · Carga</th>
               <th class="center">Hab.</th>
               <th>Disponíveis (todos brancos)</th>
               <th>Habilitados (atual)</th>
@@ -538,6 +564,7 @@
               <div class="card-head-left">
                 <span class="period-badge">${escapeHtml(row.periodo)}</span>
                 <span class="vessel-label">${escapeHtml(row.navio)}</span>
+                ${row.carga ? `<span class="cargo-tag">${escapeHtml(row.carga)}</span>` : ""}
                 <span class="faina-tag">${escapeHtml(row.faina)}</span>
               </div>
               <span class="hab-badge">${escapeHtml(row.hab)} hab.</span>
@@ -559,7 +586,13 @@
         document.getElementById("escala-body").innerHTML = rows.map(row => `
           <tr>
             <td><span class="period-badge">${escapeHtml(row.periodo)}</span></td>
-            <td><span class="vessel-label">${escapeHtml(row.navio)}</span> <span class="faina-tag">${escapeHtml(row.faina)}</span></td>
+            <td>
+              <div class="vessel-cell">
+                <span class="vessel-label">${escapeHtml(row.navio)}</span>
+                ${row.carga ? `<span class="cargo-tag">${escapeHtml(row.carga)}</span>` : ""}
+                <span class="faina-tag">${escapeHtml(row.faina)}</span>
+              </div>
+            </td>
             <td class="center">${escapeHtml(row.hab)}</td>
             <td>${renderSlots(row.disponiveis)}</td>
             <td>${renderSlots(row.habilitados)}</td>

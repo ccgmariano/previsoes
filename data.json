@@ -1,10 +1,11 @@
 {
-  "updated_at": "26/12/2026 15:40 BRT",
-  "escala_note": "Inclui projeção ABU AL ABYAD (est. ILP · saldo 9.382 t no TallyBoard ≈ 3 turnos: 19-01, 01-07 e 27/12 07-13). Regra: 3018 e 3035 ignorados nos Disponíveis.",
+  "updated_at": "26/12/2026 16:00 BRT",
+  "escala_note": "Inclui projeção ABU AL ABYAD (est. ILP · saldo 9.221 t no TallyBoard ≈ 3 turnos: 19-01, 01-07 e 27/12 07-13). Regra: 3018 e 3035 ignorados nos Disponíveis.",
   "escala": [
     {
       "periodo": "26/12 19-01",
       "navio": "ABU AL ABYAD",
+      "carga": "Coque Calcinado",
       "faina": "F12 · est. ILP",
       "hab": 14,
       "disponiveis": [
@@ -19,6 +20,7 @@
     {
       "periodo": "26/12 19-01",
       "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
       "faina": "F12",
       "hab": 14,
       "disponiveis": [
@@ -33,6 +35,7 @@
     {
       "periodo": "26/12 01-07",
       "navio": "ABU AL ABYAD",
+      "carga": "Coque Calcinado",
       "faina": "F12 · est. ILP",
       "hab": 12,
       "disponiveis": [
@@ -47,6 +50,7 @@
     {
       "periodo": "26/12 01-07",
       "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
       "faina": "F12",
       "hab": 12,
       "disponiveis": [
@@ -61,6 +65,7 @@
     {
       "periodo": "27/12 07-13",
       "navio": "ABU AL ABYAD",
+      "carga": "Coque Calcinado",
       "faina": "F12 · est. ILP",
       "hab": 4,
       "disponiveis": [
@@ -75,6 +80,7 @@
     {
       "periodo": "27/12 07-13",
       "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
       "faina": "F12",
       "hab": 4,
       "disponiveis": [
@@ -89,6 +95,7 @@
     {
       "periodo": "27/12 07-13",
       "navio": "MAERSK GANGES",
+      "carga": "Contêiner",
       "faina": "F6",
       "hab": 4,
       "disponiveis": [
@@ -103,6 +110,7 @@
     {
       "periodo": "27/12 13-19",
       "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
       "faina": "F12",
       "hab": 2,
       "disponiveis": [
@@ -110,13 +118,14 @@
         { "label": "BAL 3039", "tipo": "norm." }
       ],
       "habilitados": [
-        { "label": "CFC 3004", "tipo": "norm." },
+        { "label": "CFC [EM BRANCO]", "tipo": "" },
         { "label": "BAL [EM BRANCO]", "tipo": "" }
       ]
     },
     {
       "periodo": "27/12 13-19",
       "navio": "MAERSK GANGES",
+      "carga": "Contêiner",
       "faina": "F6",
       "hab": 2,
       "disponiveis": [

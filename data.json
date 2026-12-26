@@ -1,6 +1,6 @@
 {
-  "updated_at": "26/12/2026 17:17 BRT",
-  "escala_note": "ABU AL ABYAD 19-01 (Req. 112.586) e 01-07 (Req. 112.587) confirmados na grade. Projeção est. ILP mantida para 27/12 07-13 (saldo 8.754 t no TallyBoard). Regra: 3018 e 3035 ignorados nos Disponíveis.",
+  "updated_at": "26/12/2026 17:24 BRT",
+  "escala_note": "ABU AL ABYAD 19-01 (Req. 112.586) e 01-07 (Req. 112.587) confirmados na grade. Projeção est. ILP mantida para 27/12 07-13 (saldo 8.553 t no TallyBoard). Regra: 3018 e 3035 ignorados nos Disponíveis.",
   "escala": [
     {
       "periodo": "26/12 19-01",
@@ -112,7 +112,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         { "label": "CFC 3031", "tipo": "norm." },
         { "label": "BAL 3039", "tipo": "norm." }
@@ -127,7 +127,7 @@
       "navio": "MAERSK GANGES",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         { "label": "PLCa 3054", "tipo": "acum." },
         { "label": "PLCa 3001", "tipo": "acum." }

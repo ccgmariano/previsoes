@@ -1,6 +1,6 @@
 {
-  "updated_at": "26/12/2026 16:19 BRT",
-  "escala_note": "ABU AL ABYAD 19-01 (Req. 112.586) e 01-07 (Req. 112.587) confirmados na grade. Projeção est. ILP mantida para 27/12 07-13 (saldo 9.025 t no TallyBoard). Regra: 3018 e 3035 ignorados nos Disponíveis.",
+  "updated_at": "26/12/2026 16:57 BRT",
+  "escala_note": "ABU AL ABYAD 19-01 (Req. 112.586) e 01-07 (Req. 112.587) confirmados na grade. Projeção est. ILP mantida para 27/12 07-13 (saldo 8.832 t no TallyBoard). Regra: 3018 e 3035 ignorados nos Disponíveis.",
   "escala": [
     {
       "periodo": "26/12 19-01",
@@ -144,8 +144,8 @@
       "navio": "MAERSK GANGES",
       "status": "Navegando",
       "status_class": "navegando",
-      "eta": "ETA 27/12 05:21 BRT",
-      "detalhe": "209,7 NM a 15,8 nós rumo a Imbituba (BRIBB) · ~13,3h restantes · próximo marco: 12h"
+      "eta": "ETA 27/12 04:59 BRT",
+      "detalhe": "195,1 NM a 16,2 nós rumo a Imbituba (BRIBB) · ~12,0h restantes (marco 12h) · próximo: 6h"
     },
     {
       "navio": "CARDIFF",

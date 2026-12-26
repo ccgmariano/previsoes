@@ -1,6 +1,6 @@
 {
-  "updated_at": "26/12/2026 14:22 BRT",
-  "escala_note": "Última escala publicada: 26/12 13-19 (ABU AL ABYAD F12 — CFC 3041, BAL 3050). Atualizada automaticamente quando há mudança.",
+  "updated_at": "26/12/2026 14:26 BRT",
+  "escala_note": "Última escala publicada: 26/12 13-19 (ABU AL ABYAD F12 — CFC 3041, BAL 3050). Regra: 3018 e 3035 ignorados nos Disponíveis.",
   "escala": [
     {
       "periodo": "26/12 19-01",
@@ -37,7 +37,7 @@
       "hab": 3,
       "disponiveis": [
         { "label": "CFC 3050", "tipo": "acum." },
-        { "label": "BAL 3018", "tipo": "norm." }
+        { "label": "BAL 3020", "tipo": "norm." }
       ],
       "habilitados": [
         { "label": "CFC 3053", "tipo": "norm." },
@@ -65,7 +65,7 @@
       "hab": 1,
       "disponiveis": [
         { "label": "CFC 3004", "tipo": "norm." },
-        { "label": "BAL 3020", "tipo": "norm." }
+        { "label": "BAL 3021", "tipo": "norm." }
       ],
       "habilitados": [
         { "label": "CFC [EM BRANCO]", "tipo": "" },

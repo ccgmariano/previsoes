@@ -1,5 +1,5 @@
 {
-  "updated_at": "26/12/2026 14:10 BRT",
+  "updated_at": "26/12/2026 14:22 BRT",
   "escala_note": "Última escala publicada: 26/12 13-19 (ABU AL ABYAD F12 — CFC 3041, BAL 3050). Atualizada automaticamente quando há mudança.",
   "escala": [
     {
@@ -87,15 +87,8 @@
       ]
     }
   ],
-  "chegadas_note": "Fontes: Open Waters AIS + RDO oficial SCPar Imbituba · Referência: 26/12/2026 14:00 BRT.",
+  "chegadas_note": "Fontes: Open Waters AIS + RDO oficial SCPar Imbituba · Navios que já deixaram Imbituba são removidos automaticamente via AIS.",
   "chegadas": [
-    {
-      "navio": "ZIM NORFOLK",
-      "status": "Atracado",
-      "status_class": "atracado",
-      "eta": "25/12 18:56 BRT",
-      "detalhe": "Atracado em Imbituba (Berço 02) · VG 01 · IMO 9710220"
-    },
     {
       "navio": "MAERSK GANGES",
       "status": "Navegando",

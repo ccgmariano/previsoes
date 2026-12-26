@@ -1,5 +1,5 @@
 {
-  "updated_at": "26/12/2026 19:32 BRT",
+  "updated_at": "26/12/2026 19:50 BRT",
   "escala_note": "Última escala publicada: 26/12 01-07 (ABU: CFC 3021, BAL 3044 · OSHIMA: CFC 3029, BAL 3046). Projeção est. ILP mantida para 27/12 07-13 (saldo 7.987 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,10 +7,25 @@
       "navio": "ABU AL ABYAD",
       "carga": "Coque Calcinado",
       "faina": "F12 · est. ILP",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         { "label": "CFC 3050", "tipo": "acum." },
         { "label": "BAL 3047", "tipo": "norm." }
+      ],
+      "habilitados": [
+        { "label": "CFC 3049", "tipo": "norm." },
+        { "label": "BAL 3053", "tipo": "norm." }
+      ]
+    },
+    {
+      "periodo": "27/12 07-13",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 10,
+      "disponiveis": [
+        { "label": "CFC 3030", "tipo": "norm." },
+        { "label": "BAL 3049", "tipo": "norm." }
       ],
       "habilitados": [
         { "label": "CFC 3051", "tipo": "norm." },
@@ -19,25 +34,10 @@
     },
     {
       "periodo": "27/12 07-13",
-      "navio": "OSHIMA JAPAN",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 9,
-      "disponiveis": [
-        { "label": "CFC 3030", "tipo": "norm." },
-        { "label": "BAL 3049", "tipo": "norm." }
-      ],
-      "habilitados": [
-        { "label": "CFC 3053", "tipo": "norm." },
-        { "label": "BAL 3058", "tipo": "norm." }
-      ]
-    },
-    {
-      "periodo": "27/12 07-13",
       "navio": "MAERSK GANGES",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         { "label": "PLCa 3019", "tipo": "acum." },
         { "label": "PLCa 3041", "tipo": "acum." }
@@ -74,7 +74,7 @@
       ],
       "habilitados": [
         { "label": "PLCa 3004", "tipo": "norm." },
-        { "label": "PLCa [EM BRANCO]", "tipo": "" }
+        { "label": "PLCa 3058", "tipo": "norm." }
       ]
     },
     {
@@ -119,7 +119,7 @@
       ],
       "habilitados": [
         { "label": "CFC 3051", "tipo": "norm." },
-        { "label": "BAL 3058", "tipo": "norm." }
+        { "label": "BAL [EM BRANCO]", "tipo": "" }
       ]
     }
   ],

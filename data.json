@@ -1,5 +1,5 @@
 {
-  "updated_at": "26/12/2026 19:25 BRT",
+  "updated_at": "26/12/2026 19:32 BRT",
   "escala_note": "Última escala publicada: 26/12 01-07 (ABU: CFC 3021, BAL 3044 · OSHIMA: CFC 3029, BAL 3046). Projeção est. ILP mantida para 27/12 07-13 (saldo 7.987 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "ABU AL ABYAD",
       "carga": "Coque Calcinado",
       "faina": "F12 · est. ILP",
-      "hab": 10,
+      "hab": 9,
       "disponiveis": [
         { "label": "CFC 3050", "tipo": "acum." },
         { "label": "BAL 3047", "tipo": "norm." }
@@ -22,7 +22,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 10,
+      "hab": 9,
       "disponiveis": [
         { "label": "CFC 3030", "tipo": "norm." },
         { "label": "BAL 3049", "tipo": "norm." }
@@ -37,7 +37,7 @@
       "navio": "MAERSK GANGES",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 10,
+      "hab": 9,
       "disponiveis": [
         { "label": "PLCa 3019", "tipo": "acum." },
         { "label": "PLCa 3041", "tipo": "acum." }

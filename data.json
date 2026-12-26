@@ -1,6 +1,6 @@
 {
-  "updated_at": "26/12/2026 14:50 BRT",
-  "escala_note": "Inclui projeção ABU AL ABYAD (est. ILP · saldo 9.585 t no TallyBoard ≈ 3 turnos: 19-01, 01-07 e 27/12 07-13). Regra: 3018 e 3035 ignorados nos Disponíveis.",
+  "updated_at": "26/12/2026 15:08 BRT",
+  "escala_note": "Inclui projeção ABU AL ABYAD (est. ILP · saldo 9.382 t no TallyBoard ≈ 3 turnos: 19-01, 01-07 e 27/12 07-13). Regra: 3018 e 3035 ignorados nos Disponíveis.",
   "escala": [
     {
       "periodo": "26/12 19-01",
@@ -34,28 +34,28 @@
       "periodo": "26/12 01-07",
       "navio": "ABU AL ABYAD",
       "faina": "F12 · est. ILP",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         { "label": "CFC 3005", "tipo": "norm." },
         { "label": "BAL 3016", "tipo": "norm." }
       ],
       "habilitados": [
-        { "label": "CFC 3021", "tipo": "norm." },
-        { "label": "BAL 3046", "tipo": "norm." }
+        { "label": "CFC 3016", "tipo": "norm." },
+        { "label": "BAL 3029", "tipo": "norm." }
       ]
     },
     {
       "periodo": "26/12 01-07",
       "navio": "OSHIMA JAPAN",
       "faina": "F12",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         { "label": "CFC 3009", "tipo": "norm." },
         { "label": "BAL 3019", "tipo": "norm." }
       ],
       "habilitados": [
-        { "label": "CFC 3029", "tipo": "norm." },
-        { "label": "BAL 3051", "tipo": "norm." }
+        { "label": "CFC 3021", "tipo": "norm." },
+        { "label": "BAL 3046", "tipo": "norm." }
       ]
     },
     {

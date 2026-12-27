@@ -1,7 +1,35 @@
 {
-  "updated_at": "26/12/2026 21:17 BRT",
-  "escala_note": "Regras CCT 2025/2027 ativas.",
-  "escala": [],
+  "updated_at": "26/12/2026 21:34 BRT",
+  "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 7.560 t no TallyBoard). Regras CCT 2025/2027 ativas.",
+  "escala": [
+    {
+      "periodo": "27/12 07-13",
+      "navio": "ABU AL ABYAD",
+      "carga": "Coque Calcinado",
+      "faina": "F12 · est. ILP",
+      "hab": 0,
+      "disponiveis": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    }
+  ],
   "chegadas_note": "",
   "chegadas": [
     {

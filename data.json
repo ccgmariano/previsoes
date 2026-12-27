@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 16:20 BRT",
+  "updated_at": "27/12/2026 16:25 BRT",
   "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 1.526 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -26,33 +26,6 @@
         {
           "label": "BAL 3029",
           "tipo": "acum."
-        }
-      ]
-    },
-    {
-      "periodo": "27/12 19-01",
-      "navio": "MAERSK GANGES",
-      "carga": "Contêiner",
-      "faina": "F6",
-      "hab": 11,
-      "disponiveis": [
-        {
-          "label": "PLCa 3001",
-          "tipo": "acum."
-        },
-        {
-          "label": "PLCa 3004",
-          "tipo": "norm."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "PLCa 3001",
-          "tipo": "acum."
-        },
-        {
-          "label": "PLCa 3004",
-          "tipo": "norm."
         }
       ]
     },
@@ -105,8 +78,8 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3056",
+          "tipo": "norm."
         }
       ]
     },
@@ -128,7 +101,7 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3056",
+          "label": "CFC 3004",
           "tipo": "norm."
         },
         {
@@ -145,11 +118,11 @@
       "hab": 3,
       "disponiveis": [
         {
-          "label": "PLCa 3016",
-          "tipo": "norm."
+          "label": "PLCa 3001",
+          "tipo": "acum."
         },
         {
-          "label": "PLCa 3030",
+          "label": "PLCa 3004",
           "tipo": "norm."
         }
       ],
@@ -226,11 +199,11 @@
       "hab": 2,
       "disponiveis": [
         {
-          "label": "PLCa 3044",
+          "label": "PLCa 3016",
           "tipo": "norm."
         },
         {
-          "label": "PLCa 3004",
+          "label": "PLCa 3030",
           "tipo": "norm."
         }
       ],
@@ -280,11 +253,11 @@
       "hab": 2,
       "disponiveis": [
         {
-          "label": "CFC 3001",
+          "label": "CFC 3002",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3046",
+          "label": "BAL 3044",
           "tipo": "acum."
         }
       ],

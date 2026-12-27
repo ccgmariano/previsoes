@@ -1,13 +1,13 @@
 {
-  "updated_at": "26/12/2026 22:49 BRT",
-  "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 7.239 t no TallyBoard). Regras CCT 2025/2027 ativas.",
+  "updated_at": "26/12/2026 23:14 BRT",
+  "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 7.007 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "27/12 07-13",
       "navio": "ABU AL ABYAD",
       "carga": "Coque Calcinado",
       "faina": "F12 · est. ILP",
-      "hab": 14,
+      "hab": 15,
       "disponiveis": [
         {
           "label": "CFC 3001",
@@ -34,7 +34,7 @@
       "navio": "MAERSK GANGES",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 14,
+      "hab": 15,
       "disponiveis": [
         {
           "label": "PLCa 3019",
@@ -61,7 +61,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 14,
+      "hab": 15,
       "disponiveis": [
         {
           "label": "CFC 3002",
@@ -88,7 +88,7 @@
       "navio": "MAERSK GANGES",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "PLCa 3041",
@@ -115,7 +115,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3004",
@@ -142,7 +142,7 @@
       "navio": "MAERSK GANGES",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "PLCa 3050",
@@ -169,7 +169,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3016",

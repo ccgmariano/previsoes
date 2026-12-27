@@ -1,13 +1,13 @@
 {
-  "updated_at": "27/12/2026 12:15 BRT",
-  "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 2.509 t no TallyBoard). Regras CCT 2025/2027 ativas.",
+  "updated_at": "27/12/2026 15:06 BRT",
+  "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 2.037 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "27/12 19-01",
       "navio": "ABU AL ABYAD",
       "carga": "Coque Calcinado",
       "faina": "F12 · est. ILP",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3044",
@@ -20,12 +20,228 @@
       ],
       "habilitados": [
         {
+          "label": "CFC 3002",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3029",
+          "tipo": "acum."
+        }
+      ]
+    },
+    {
+      "periodo": "27/12 19-01",
+      "navio": "MAERSK GANGES",
+      "carga": "Contêiner",
+      "faina": "F6",
+      "hab": 10,
+      "disponiveis": [
+        {
+          "label": "PLCa 3001",
+          "tipo": "acum."
+        },
+        {
+          "label": "PLCa 3004",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "PLCa 3001",
+          "tipo": "acum."
+        },
+        {
+          "label": "PLCa 3004",
+          "tipo": "norm."
+        }
+      ]
+    },
+    {
+      "periodo": "27/12 19-01",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 10,
+      "disponiveis": [
+        {
           "label": "CFC 3046",
           "tipo": "acum."
         },
         {
           "label": "BAL 3029",
           "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3021",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3058",
+          "tipo": "norm."
+        }
+      ]
+    },
+    {
+      "periodo": "27/12 01-07",
+      "navio": "KAI RUI",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 7,
+      "disponiveis": [
+        {
+          "label": "CFC 3041",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3050",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3051",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "27/12 01-07",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 7,
+      "disponiveis": [
+        {
+          "label": "CFC 3049",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3019",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3056",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 07-13",
+      "navio": "KAI RUI",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 3,
+      "disponiveis": [
+        {
+          "label": "CFC 3051",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3053",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3057",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 07-13",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 3,
+      "disponiveis": [
+        {
+          "label": "CFC 3054",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3010",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 13-19",
+      "navio": "KAI RUI",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 2,
+      "disponiveis": [
+        {
+          "label": "CFC 3055",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3016",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 13-19",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 2,
+      "disponiveis": [
+        {
+          "label": "CFC 3001",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3039",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 01:05 BRT",
+  "updated_at": "27/12/2026 01:18 BRT",
   "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 5.842 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "ABU AL ABYAD",
       "carga": "Coque Calcinado",
       "faina": "F12",
-      "hab": 13,
+      "hab": 14,
       "disponiveis": [
         {
           "label": "CFC 3050",
@@ -34,7 +34,7 @@
       "navio": "MAERSK GANGES",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 13,
+      "hab": 14,
       "disponiveis": [
         {
           "label": "PLCa 3019",
@@ -53,6 +53,33 @@
         {
           "label": "PLCa 3041",
           "tipo": "acum."
+        }
+      ]
+    },
+    {
+      "periodo": "27/12 07-13",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 14,
+      "disponiveis": [
+        {
+          "label": "CFC 3030",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3049",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3039",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3051",
+          "tipo": "norm."
         }
       ]
     },
@@ -101,11 +128,11 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3051",
+          "label": "CFC 3053",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3053",
+          "label": "BAL 3057",
           "tipo": "norm."
         }
       ]
@@ -115,7 +142,7 @@
       "navio": "MAERSK GANGES",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "PLCa 3001",
@@ -142,10 +169,10 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
-          "label": "CFC 3030",
+          "label": "CFC 3031",
           "tipo": "norm."
         },
         {
@@ -155,8 +182,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3046",
+          "tipo": "norm."
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -169,10 +196,10 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3031",
+          "label": "CFC 3039",
           "tipo": "norm."
         },
         {
@@ -182,7 +209,7 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
+          "label": "CFC 3051",
           "tipo": "norm."
         },
         {

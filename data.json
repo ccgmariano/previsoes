@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 15:06 BRT",
+  "updated_at": "27/12/2026 15:20 BRT",
   "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 2.037 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -139,6 +139,33 @@
     },
     {
       "periodo": "28/12 07-13",
+      "navio": "CARDIFF",
+      "carga": "Contêiner",
+      "faina": "F6",
+      "hab": 3,
+      "disponiveis": [
+        {
+          "label": "PLCa 3016",
+          "tipo": "norm."
+        },
+        {
+          "label": "PLCa 3030",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "PLCa 3057",
+          "tipo": "acum."
+        },
+        {
+          "label": "PLCa [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 07-13",
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
@@ -155,8 +182,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
-          "tipo": "norm."
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -193,6 +220,33 @@
     },
     {
       "periodo": "28/12 13-19",
+      "navio": "CARDIFF",
+      "carga": "Contêiner",
+      "faina": "F6",
+      "hab": 2,
+      "disponiveis": [
+        {
+          "label": "PLCa 3044",
+          "tipo": "norm."
+        },
+        {
+          "label": "PLCa 3004",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "PLCa [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "PLCa [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 13-19",
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
@@ -203,7 +257,7 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL 3016",
+          "label": "BAL 3039",
           "tipo": "acum."
         }
       ],
@@ -230,7 +284,7 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL 3039",
+          "label": "BAL 3046",
           "tipo": "acum."
         }
       ],

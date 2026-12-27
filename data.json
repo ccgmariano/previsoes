@@ -1,6 +1,6 @@
 {
-  "updated_at": "27/12/2026 17:01 BRT",
-  "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 1.526 t no TallyBoard). Regras CCT 2025/2027 ativas.",
+  "updated_at": "27/12/2026 17:14 BRT",
+  "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "27/12 19-01",
@@ -58,7 +58,7 @@
     },
     {
       "periodo": "27/12 01-07",
-      "navio": "KAI RUI",
+      "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
       "hab": 8,
@@ -85,7 +85,7 @@
     },
     {
       "periodo": "27/12 01-07",
-      "navio": "OSHIMA JAPAN",
+      "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
       "hab": 8,
@@ -107,6 +107,60 @@
         {
           "label": "BAL 3058",
           "tipo": "norm."
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 07-13",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 3,
+      "disponiveis": [
+        {
+          "label": "CFC 3051",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3053",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 07-13",
+      "navio": "KAI RUI",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 3,
+      "disponiveis": [
+        {
+          "label": "CFC 3054",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3010",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
         }
       ]
     },
@@ -138,18 +192,18 @@
       ]
     },
     {
-      "periodo": "28/12 07-13",
-      "navio": "KAI RUI",
+      "periodo": "28/12 13-19",
+      "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 3,
+      "hab": 2,
       "disponiveis": [
         {
-          "label": "CFC 3051",
-          "tipo": "acum."
+          "label": "CFC 3055",
+          "tipo": "norm."
         },
         {
-          "label": "BAL 3053",
+          "label": "BAL 3039",
           "tipo": "acum."
         }
       ],
@@ -165,18 +219,18 @@
       ]
     },
     {
-      "periodo": "28/12 07-13",
-      "navio": "OSHIMA JAPAN",
+      "periodo": "28/12 13-19",
+      "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 3,
+      "hab": 2,
       "disponiveis": [
         {
-          "label": "CFC 3054",
+          "label": "CFC 3002",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3010",
+          "label": "BAL 3044",
           "tipo": "acum."
         }
       ],
@@ -217,60 +271,6 @@
           "tipo": ""
         }
       ]
-    },
-    {
-      "periodo": "28/12 13-19",
-      "navio": "KAI RUI",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 2,
-      "disponiveis": [
-        {
-          "label": "CFC 3055",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3039",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "28/12 13-19",
-      "navio": "OSHIMA JAPAN",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 2,
-      "disponiveis": [
-        {
-          "label": "CFC 3002",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3044",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
     }
   ],
   "chegadas_note": "",
@@ -286,8 +286,8 @@
       "navio": "CARDIFF",
       "status": "Navegando",
       "status_class": "navegando",
-      "eta": "ETA 28/12 04:50 BRT",
-      "detalhe": "147,5 NM a 12,5 nós rumo a Imbituba (BRIBB) · ~11,8h restantes · próximo marco: 6h"
+      "eta": "ETA 28/12 04:55 BRT",
+      "detalhe": "145,0 NM a 12,4 nós rumo a Imbituba (BRIBB) · ~11,7h restantes · próximo marco: 6h"
     }
   ]
 }

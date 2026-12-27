@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 16:48 BRT",
+  "updated_at": "27/12/2026 16:54 BRT",
   "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 1.526 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -61,7 +61,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "CFC 3041",
@@ -78,7 +78,7 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL 3058",
+          "label": "BAL 3001",
           "tipo": "norm."
         }
       ]
@@ -88,7 +88,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "CFC 3049",
@@ -101,11 +101,11 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3001",
+          "label": "CFC 3004",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3056",
+          "label": "BAL 3058",
           "tipo": "norm."
         }
       ]
@@ -132,8 +132,8 @@
           "tipo": "acum."
         },
         {
-          "label": "PLCa [EM BRANCO]",
-          "tipo": ""
+          "label": "PLCa 3056",
+          "tipo": "norm."
         }
       ]
     },

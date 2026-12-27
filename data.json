@@ -1,6 +1,6 @@
 {
-  "updated_at": "27/12/2026 16:10 BRT",
-  "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 1.617 t no TallyBoard). Regras CCT 2025/2027 ativas.",
+  "updated_at": "27/12/2026 16:20 BRT",
+  "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 1.526 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "27/12 19-01",
@@ -304,17 +304,17 @@
   "chegadas": [
     {
       "navio": "MAERSK GANGES",
-      "status": "Navegando",
-      "status_class": "navegando",
-      "eta": "ETA 27/12 05:29 BRT",
-      "detalhe": "167,9 NM a 15,4 nós rumo a Imbituba (BRIBB) · ~10,3h restantes · próximo marco: 6h"
+      "status": "Atracado",
+      "status_class": "atracado",
+      "eta": "Atracado em Imbituba",
+      "detalhe": "Berço 02 · VG 47"
     },
     {
       "navio": "CARDIFF",
-      "status": "Previsto",
-      "status_class": "previsto",
-      "eta": "ETA 28/12 05:00 BRT",
-      "detalhe": "Atracado em Paranaguá (BRPNG, 0,0 nós) · ETA SCPar Imbituba · VG 14"
+      "status": "Navegando",
+      "status_class": "navegando",
+      "eta": "ETA 28/12 04:44 BRT",
+      "detalhe": "156,3 NM a 12,6 nós rumo a Imbituba (BRIBB) · ~12,4h restantes · próximo marco: 12h"
     }
   ]
 }

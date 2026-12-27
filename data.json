@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 16:54 BRT",
+  "updated_at": "27/12/2026 17:01 BRT",
   "escala_note": "Projeção est. ILP (ABU AL ABYAD: saldo 1.526 t no TallyBoard). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -286,8 +286,8 @@
       "navio": "CARDIFF",
       "status": "Navegando",
       "status_class": "navegando",
-      "eta": "ETA 28/12 04:44 BRT",
-      "detalhe": "156,3 NM a 12,6 nós rumo a Imbituba (BRIBB) · ~12,4h restantes · próximo marco: 12h"
+      "eta": "ETA 28/12 04:50 BRT",
+      "detalhe": "147,5 NM a 12,5 nós rumo a Imbituba (BRIBB) · ~11,8h restantes · próximo marco: 6h"
     }
   ]
 }

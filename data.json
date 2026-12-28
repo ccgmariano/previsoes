@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 15:59 BRT",
+  "updated_at": "28/12/2026 16:14 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3030",
@@ -34,7 +34,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3031",
@@ -61,7 +61,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "PLCa 3001",
@@ -88,7 +88,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3010",
@@ -115,7 +115,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3016",
@@ -142,7 +142,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "PLCa 3054",
@@ -155,8 +155,8 @@
       ],
       "habilitados": [
         {
-          "label": "PLCa [EM BRANCO]",
-          "tipo": ""
+          "label": "PLCa 3019",
+          "tipo": "norm."
         },
         {
           "label": "PLCa [EM BRANCO]",

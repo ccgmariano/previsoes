@@ -412,6 +412,12 @@
       background: rgba(227, 179, 65, 0.12);
     }
 
+    .badge.fundeado {
+      color: #f0883e;
+      border-color: rgba(240, 136, 62, 0.4);
+      background: rgba(240, 136, 62, 0.12);
+    }
+
     .arrival-meta {
       display: flex;
       flex-wrap: wrap;
@@ -564,10 +570,99 @@
       }).join("") + '</div>';
     }
 
+    function formatBrDateTime(iso) {
+      if (!iso) return "";
+      const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+      if (!m) return String(iso);
+      return `${m[3]}/${m[2]} ${m[4]}:${m[5]} BRT`;
+    }
+
+    function mapChegadasFromLineup(lineupData) {
+      const all = (lineupData && Array.isArray(lineupData.vessels)) ? lineupData.vessels : [];
+      const containerShips = all.filter(v => {
+        const cargo = String(v.cargo || "").toLowerCase();
+        const op = String(v.operator || "").toLowerCase();
+        return cargo.includes("cont") || op.includes("santos brasi");
+      });
+
+      const activeStatuses = new Set(["atracado", "navegando", "fundeado"]);
+      let selected = containerShips.filter(v => activeStatuses.has(v.status) || v.ais_in_window);
+      if (!selected.length) selected = containerShips.slice(0, 4);
+
+      const statusLabels = {
+        atracado: "Atracado",
+        navegando: "Navegando",
+        fundeado: "Fundeado",
+        previsto: "Previsto"
+      };
+
+      return selected.map(v => {
+        const st = statusLabels[v.status] ? v.status : "previsto";
+        const vg = v.voyage ? `VG ${v.voyage}` : "";
+        const ais = v.ais || null;
+        let eta = "Previsto";
+        let detalhe = "";
+
+        if (st === "atracado") {
+          eta = "Atracado em Imbituba";
+          const berth = v.berth ? `Berço 0${v.berth}`.replace(/^Berço 0(\d{2})/, "Berço $1") : "Berço 02";
+          const etd = v.etd_lineup ? `Saída prev. ${formatBrDateTime(v.etd_lineup)}` : "";
+          detalhe = [berth, etd, vg].filter(Boolean).join(" · ");
+        } else if (st === "navegando") {
+          const etaIso = v.eta_dynamic || v.eta_lineup;
+          eta = etaIso ? `ETA ${formatBrDateTime(etaIso)}` : "Navegando";
+          if (ais) {
+            const dest = ais.destination || "BRIBB";
+            const distSpeed = `${ais.distance_br || ""} a ${ais.speed_br || ""} rumo a Imbituba (${dest})`.trim();
+            const rem = v.remaining_br ? `~${v.remaining_br} restantes` : "";
+            detalhe = [distSpeed, rem, vg].filter(Boolean).join(" · ");
+          } else {
+            detalhe = ["Rumo a Imbituba", vg].filter(Boolean).join(" · ");
+          }
+        } else if (st === "fundeado") {
+          const etaIso = v.eta_dynamic || v.eta_lineup;
+          eta = etaIso ? `ETA ${formatBrDateTime(etaIso)}` : "Fundeado";
+          const dist = ais && ais.distance_br ? `Fundeado ao largo (${ais.distance_br})` : "Fundeado ao largo";
+          detalhe = [dist, vg].filter(Boolean).join(" · ");
+        } else {
+          const etaIso = v.eta_dynamic || v.eta_lineup;
+          eta = etaIso ? `ETA ${formatBrDateTime(etaIso)}` : "Previsto";
+          if (ais) {
+            const moving = Number(ais.speed_kmh || 0) > 3.7;
+            const dest = ais.destination || "porto anterior";
+            const pos = moving ? `Rumo a ${dest}` : `Atracado em ${dest}`;
+            detalhe = [`${pos} (${ais.speed_br || "0,0 km/h"})`, "ETA SCPar Imbituba", vg].filter(Boolean).join(" · ");
+          } else {
+            detalhe = ["ETA SCPar Imbituba", vg].filter(Boolean).join(" · ");
+          }
+        }
+
+        return {
+          navio: v.name || "—",
+          status: statusLabels[st],
+          status_class: st,
+          eta,
+          detalhe
+        };
+      });
+    }
+
     async function load() {
       try {
-        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
-        const data = await res.json();
+        const ts = Date.now();
+        const [escalaRes, chegadasRes] = await Promise.all([
+          fetch(`./data.json?t=${ts}`, { cache: "no-store" }),
+          fetch(`../CHEGADAS/data/imbituba.json?t=${ts}`, { cache: "no-store" }).catch(() => null)
+        ]);
+        const data = await escalaRes.json();
+        let ships = data.chegadas || [];
+        if (chegadasRes && chegadasRes.ok) {
+          try {
+            const lineupData = await chegadasRes.json();
+            const mapped = mapChegadasFromLineup(lineupData);
+            if (mapped.length) ships = mapped;
+          } catch (_) {}
+        }
 
         const rawUpdated = data.updated_at || "—";
         const [baseUpdated, verifPart] = rawUpdated.split(" · Verificado");
@@ -621,8 +716,7 @@
 
         document.getElementById("escala-note").textContent = data.escala_note || "";
 
-        // Arrivals
-        const ships = data.chegadas || [];
+        // Arrivals (Contêiner — integrado ao projeto CHEGADAS)
         document.getElementById("chegadas-list").innerHTML = ships.length
           ? ships.map(ship => `
             <article class="arrival-card">
@@ -638,7 +732,7 @@
           `).join("")
           : '<div class="arrival-card"><span class="detail">Nenhum navio de contêiner previsto no momento.</span></div>';
 
-        document.getElementById("chegadas-note").textContent = data.chegadas_note || "";
+        document.getElementById("chegadas-note").textContent = "";
       } catch (err) {
         document.getElementById("escala-cards").innerHTML =
           '<div class="period-card"><span class="detail">Erro ao carregar os dados.</span></div>';

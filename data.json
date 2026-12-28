@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 23:13 BRT",
+  "updated_at": "28/12/2026 00:02 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 11,
+      "hab": 12,
       "disponiveis": [
         {
           "label": "CFC 3054",
@@ -34,7 +34,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 11,
+      "hab": 12,
       "disponiveis": [
         {
           "label": "CFC 3005",
@@ -51,8 +51,8 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL 3011",
-          "tipo": "norm."
+          "label": "BAL 3010",
+          "tipo": "acum."
         }
       ]
     },
@@ -61,7 +61,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 11,
+      "hab": 12,
       "disponiveis": [
         {
           "label": "PLCa 3016",
@@ -333,15 +333,15 @@
       "navio": "MAERSK GANGES",
       "status": "Navegando",
       "status_class": "navegando",
-      "eta": "ETA 28/12 00:40 BRT",
+      "eta": "ETA 28/12 01:41 BRT",
       "detalhe": "26,2 NM a 15,8 nós rumo a Imbituba (BRRIG) · ~1,7h restantes · próximo marco: 1h"
     },
     {
       "navio": "CARDIFF",
       "status": "Navegando",
       "status_class": "navegando",
-      "eta": "ETA 28/12 04:42 BRT",
-      "detalhe": "70,6 NM a 12,4 nós rumo a Imbituba (BRIBB) · ~5,7h restantes · próximo marco: 5h"
+      "eta": "ETA 28/12 04:50 BRT",
+      "detalhe": "58,2 NM a 12,1 nós rumo a Imbituba (BRIBB) · ~4,8h restantes · próximo marco: 4h"
     }
   ]
 }

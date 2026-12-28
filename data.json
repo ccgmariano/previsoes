@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 09:21 BRT",
+  "updated_at": "28/12/2026 10:15 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 7,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3011",
@@ -24,8 +24,8 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3021",
+          "tipo": "acum."
         }
       ]
     },
@@ -34,7 +34,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 7,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3019",
@@ -51,8 +51,8 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3046",
+          "tipo": "norm."
         }
       ]
     },
@@ -61,7 +61,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 7,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "PLCa 3044",
@@ -74,12 +74,12 @@
       ],
       "habilitados": [
         {
-          "label": "PLCa 3057",
-          "tipo": "acum."
+          "label": "PLCa 3050",
+          "tipo": "norm."
         },
         {
-          "label": "PLCa 3056",
-          "tipo": "norm."
+          "label": "PLCa 3057",
+          "tipo": "acum."
         }
       ]
     },
@@ -155,12 +155,12 @@
       ],
       "habilitados": [
         {
-          "label": "PLCa 3058",
+          "label": "PLCa 3056",
           "tipo": "norm."
         },
         {
-          "label": "PLCa [EM BRANCO]",
-          "tipo": ""
+          "label": "PLCa 3058",
+          "tipo": "norm."
         }
       ]
     },
@@ -250,7 +250,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 3,
+      "hab": 5,
       "disponiveis": [
         {
           "label": "CFC 3021",
@@ -263,7 +263,7 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
+          "label": "CFC 3021",
           "tipo": "acum."
         },
         {
@@ -277,7 +277,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 3,
+      "hab": 5,
       "disponiveis": [
         {
           "label": "CFC 3039",
@@ -290,7 +290,7 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3056",
+          "label": "CFC 3057",
           "tipo": "acum."
         },
         {

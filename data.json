@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 13:14 BRT · Verificado às 15:28 (sem alterações)",
+  "updated_at": "28/12/2026 15:59 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3030",
@@ -24,8 +24,8 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL 3002",
-          "tipo": "acum."
+          "label": "BAL 3058",
+          "tipo": "norm."
         }
       ]
     },
@@ -34,7 +34,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3031",
@@ -47,12 +47,12 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3051",
+          "label": "CFC 3002",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3058",
-          "tipo": "norm."
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
         }
       ]
     },
@@ -61,7 +61,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "PLCa 3001",
@@ -102,7 +102,7 @@
       "habilitados": [
         {
           "label": "CFC 3053",
-          "tipo": "norm."
+          "tipo": "acum."
         },
         {
           "label": "BAL 3054",
@@ -169,7 +169,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3021",
@@ -196,7 +196,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3029",
@@ -223,7 +223,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "PLCa 3041",
@@ -250,7 +250,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 1,
+      "hab": 2,
       "disponiveis": [
         {
           "label": "PLCa 3001",

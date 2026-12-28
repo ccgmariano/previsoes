@@ -108,6 +108,16 @@
       font-weight: 600;
     }
 
+    .verified-line {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .verified-line:empty {
+      display: none;
+    }
+
     section {
       margin-bottom: 24px;
     }
@@ -452,6 +462,10 @@
         font-size: 1.3rem;
       }
 
+      .updated {
+        text-align: right;
+      }
+
       .cards-list {
         display: none;
       }
@@ -488,7 +502,10 @@
         <h1>Previsões</h1>
         <span class="live-pill"><span class="live-dot"></span>Conferentes</span>
       </div>
-      <div class="updated">Atualizado em <strong id="updated-at">—</strong></div>
+      <div class="updated">
+        <div>Atualizado em <strong id="updated-at">—</strong></div>
+        <div id="verified-at" class="verified-line"></div>
+      </div>
     </header>
 
     <section>
@@ -552,7 +569,10 @@
         const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
         const data = await res.json();
 
-        document.getElementById("updated-at").textContent = data.updated_at || "—";
+        const rawUpdated = data.updated_at || "—";
+        const [baseUpdated, verifPart] = rawUpdated.split(" · Verificado");
+        document.getElementById("updated-at").textContent = baseUpdated;
+        document.getElementById("verified-at").textContent = verifPart ? `Verificado${verifPart}` : "";
 
         const rows = data.escala || [];
         const firstPeriod = rows.length ? rows[0].periodo : "";

@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 07:53 BRT",
+  "updated_at": "28/12/2026 09:01 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -88,7 +88,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "CFC 3020",
@@ -115,7 +115,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "CFC 3029",
@@ -142,7 +142,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "PLCa 3001",
@@ -169,7 +169,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "CFC 3010",
@@ -196,7 +196,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "CFC 3016",
@@ -223,7 +223,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "PLCa 3054",
@@ -250,7 +250,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 1,
+      "hab": 2,
       "disponiveis": [
         {
           "label": "CFC 3021",
@@ -263,8 +263,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3056",
+          "tipo": "acum."
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -277,7 +277,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 1,
+      "hab": 2,
       "disponiveis": [
         {
           "label": "CFC 3039",

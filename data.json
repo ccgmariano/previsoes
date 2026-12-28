@@ -1,88 +1,7 @@
 {
-  "updated_at": "28/12/2026 05:06 BRT",
+  "updated_at": "28/12/2026 05:35 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
-    {
-      "periodo": "28/12 07-13",
-      "navio": "OSHIMA JAPAN",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 13,
-      "disponiveis": [
-        {
-          "label": "CFC 3054",
-          "tipo": "acum."
-        },
-        {
-          "label": "BAL 3053",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3054",
-          "tipo": "acum."
-        },
-        {
-          "label": "BAL 3053",
-          "tipo": "acum."
-        }
-      ]
-    },
-    {
-      "periodo": "28/12 07-13",
-      "navio": "KAI RUI",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 13,
-      "disponiveis": [
-        {
-          "label": "CFC 3005",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3010",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3009",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3010",
-          "tipo": "acum."
-        }
-      ]
-    },
-    {
-      "periodo": "28/12 07-13",
-      "navio": "CARDIFF",
-      "carga": "Contêiner",
-      "faina": "F6",
-      "hab": 13,
-      "disponiveis": [
-        {
-          "label": "PLCa 3016",
-          "tipo": "norm."
-        },
-        {
-          "label": "PLCa 3019",
-          "tipo": "norm."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "PLCa 3016",
-          "tipo": "norm."
-        },
-        {
-          "label": "PLCa 3049",
-          "tipo": "norm."
-        }
-      ]
-    },
     {
       "periodo": "28/12 13-19",
       "navio": "OSHIMA JAPAN",
@@ -91,11 +10,11 @@
       "hab": 7,
       "disponiveis": [
         {
-          "label": "CFC 3009",
-          "tipo": "norm."
+          "label": "CFC 3054",
+          "tipo": "acum."
         },
         {
-          "label": "BAL 3044",
+          "label": "BAL 3053",
           "tipo": "acum."
         }
       ],
@@ -118,18 +37,18 @@
       "hab": 7,
       "disponiveis": [
         {
-          "label": "CFC 3011",
+          "label": "CFC 3005",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3021",
+          "label": "BAL 3010",
           "tipo": "acum."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3053",
+          "tipo": "norm."
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -145,11 +64,11 @@
       "hab": 7,
       "disponiveis": [
         {
-          "label": "PLCa 3030",
+          "label": "PLCa 3016",
           "tipo": "norm."
         },
         {
-          "label": "PLCa 3041",
+          "label": "PLCa 3019",
           "tipo": "norm."
         }
       ],
@@ -172,11 +91,11 @@
       "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3020",
+          "label": "CFC 3009",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3051",
+          "label": "BAL 3044",
           "tipo": "acum."
         }
       ],
@@ -199,11 +118,11 @@
       "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3029",
+          "label": "CFC 3011",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3002",
+          "label": "BAL 3051",
           "tipo": "acum."
         }
       ],
@@ -253,18 +172,18 @@
       "hab": 5,
       "disponiveis": [
         {
-          "label": "CFC 3010",
-          "tipo": "acum."
+          "label": "CFC 3020",
+          "tipo": "norm."
         },
         {
-          "label": "BAL 3054",
+          "label": "BAL 3029",
           "tipo": "acum."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC 3053",
-          "tipo": "acum."
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -280,11 +199,11 @@
       "hab": 5,
       "disponiveis": [
         {
-          "label": "CFC 3016",
-          "tipo": "acum."
+          "label": "CFC 3021",
+          "tipo": "norm."
         },
         {
-          "label": "BAL 3005",
+          "label": "BAL 3002",
           "tipo": "acum."
         }
       ],
@@ -307,11 +226,11 @@
       "hab": 5,
       "disponiveis": [
         {
-          "label": "PLCa 3049",
+          "label": "PLCa 3030",
           "tipo": "norm."
         },
         {
-          "label": "PLCa 3050",
+          "label": "PLCa 3041",
           "tipo": "norm."
         }
       ],
@@ -322,6 +241,60 @@
         },
         {
           "label": "PLCa [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "29/12 07-13",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 1,
+      "disponiveis": [
+        {
+          "label": "CFC 3010",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3054",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "29/12 07-13",
+      "navio": "KAI RUI",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 1,
+      "disponiveis": [
+        {
+          "label": "CFC 3016",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3005",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
           "tipo": ""
         }
       ]

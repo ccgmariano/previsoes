@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 10:15 BRT",
+  "updated_at": "28/12/2026 10:27 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -290,11 +290,38 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
-          "tipo": "acum."
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "29/12 07-13",
+      "navio": "CARDIFF",
+      "carga": "Contêiner",
+      "faina": "F6",
+      "hab": 5,
+      "disponiveis": [
+        {
+          "label": "PLCa 3019",
+          "tipo": "acum."
+        },
+        {
+          "label": "PLCa 3041",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "PLCa 3057",
+          "tipo": "acum."
+        },
+        {
+          "label": "PLCa [EM BRANCO]",
           "tipo": ""
         }
       ]

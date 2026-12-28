@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 02:09 BRT",
+  "updated_at": "28/12/2026 03:10 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -333,8 +333,8 @@
       "navio": "CARDIFF",
       "status": "Navegando",
       "status_class": "navegando",
-      "eta": "ETA 28/12 04:52 BRT",
-      "detalhe": "32,7 NM a 12,1 nós rumo a Imbituba (BRIBB) · ~2,7h restantes · próximo marco: 2h"
+      "eta": "ETA 28/12 04:51 BRT",
+      "detalhe": "20,0 NM a 11,9 nós rumo a Imbituba (BRIBB) · ~1,7h restantes · próximo marco: 1h"
     }
   ]
 }

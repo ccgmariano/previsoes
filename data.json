@@ -1,97 +1,16 @@
 {
-  "updated_at": "28/12/2026 11:20 BRT",
+  "updated_at": "28/12/2026 12:43 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
-    {
-      "periodo": "28/12 13-19",
-      "navio": "OSHIMA JAPAN",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 15,
-      "disponiveis": [
-        {
-          "label": "CFC 3011",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3005",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3011",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3021",
-          "tipo": "acum."
-        }
-      ]
-    },
-    {
-      "periodo": "28/12 13-19",
-      "navio": "KAI RUI",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 15,
-      "disponiveis": [
-        {
-          "label": "CFC 3019",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3021",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3020",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3029",
-          "tipo": "acum."
-        }
-      ]
-    },
-    {
-      "periodo": "28/12 13-19",
-      "navio": "CARDIFF",
-      "carga": "Contêiner",
-      "faina": "F6",
-      "hab": 15,
-      "disponiveis": [
-        {
-          "label": "PLCa 3044",
-          "tipo": "acum."
-        },
-        {
-          "label": "PLCa 3050",
-          "tipo": "norm."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "PLCa 3044",
-          "tipo": "acum."
-        },
-        {
-          "label": "PLCa 3050",
-          "tipo": "norm."
-        }
-      ]
-    },
     {
       "periodo": "28/12 19-01",
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 11,
+      "hab": 8,
       "disponiveis": [
         {
-          "label": "CFC 3020",
+          "label": "CFC 3030",
           "tipo": "norm."
         },
         {
@@ -105,8 +24,8 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3058",
+          "tipo": "norm."
         }
       ]
     },
@@ -115,10 +34,10 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 11,
+      "hab": 8,
       "disponiveis": [
         {
-          "label": "CFC 3029",
+          "label": "CFC 3031",
           "tipo": "norm."
         },
         {
@@ -128,7 +47,7 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
+          "label": "CFC 3002",
           "tipo": "norm."
         },
         {
@@ -142,7 +61,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 11,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "PLCa 3001",
@@ -155,12 +74,12 @@
       ],
       "habilitados": [
         {
-          "label": "PLCa 3056",
-          "tipo": "norm."
+          "label": "PLCa 3001",
+          "tipo": "acum."
         },
         {
-          "label": "PLCa 3058",
-          "tipo": "norm."
+          "label": "PLCa 3004",
+          "tipo": "acum."
         }
       ]
     },
@@ -169,14 +88,14 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "CFC 3010",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3009",
+          "label": "BAL 3005",
           "tipo": "norm."
         }
       ],
@@ -186,8 +105,8 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3054",
+          "tipo": "acum."
         }
       ]
     },
@@ -196,14 +115,14 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "CFC 3016",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3031",
+          "label": "BAL 3009",
           "tipo": "norm."
         }
       ],
@@ -223,14 +142,14 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "PLCa 3054",
           "tipo": "norm."
         },
         {
-          "label": "PLCa 3030",
+          "label": "PLCa 3019",
           "tipo": "norm."
         }
       ],
@@ -250,15 +169,15 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "CFC 3021",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3044",
-          "tipo": "acum."
+          "label": "BAL 3011",
+          "tipo": "norm."
         }
       ],
       "habilitados": [
@@ -277,21 +196,21 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3039",
-          "tipo": "norm."
+          "label": "CFC 3029",
+          "tipo": "acum."
         },
         {
-          "label": "BAL 3005",
-          "tipo": "acum."
+          "label": "BAL 3020",
+          "tipo": "norm."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3020",
+          "tipo": "acum."
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -304,15 +223,42 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
-        {
-          "label": "PLCa 3019",
-          "tipo": "acum."
-        },
         {
           "label": "PLCa 3041",
           "tipo": "norm."
+        },
+        {
+          "label": "PLCa 3044",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "PLCa 3057",
+          "tipo": "acum."
+        },
+        {
+          "label": "PLCa 3056",
+          "tipo": "acum."
+        }
+      ]
+    },
+    {
+      "periodo": "29/12 13-19",
+      "navio": "CARDIFF",
+      "carga": "Contêiner",
+      "faina": "F6",
+      "hab": 1,
+      "disponiveis": [
+        {
+          "label": "PLCa 3001",
+          "tipo": "acum."
+        },
+        {
+          "label": "PLCa 3004",
+          "tipo": "acum."
         }
       ],
       "habilitados": [

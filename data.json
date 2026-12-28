@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 18:03 BRT",
+  "updated_at": "28/12/2026 18:14 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -169,7 +169,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 3,
+      "hab": 5,
       "disponiveis": [
         {
           "label": "PLCa 3001",

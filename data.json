@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 01:30 BRT",
+  "updated_at": "28/12/2026 01:42 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -330,18 +330,11 @@
   "chegadas_note": "",
   "chegadas": [
     {
-      "navio": "MAERSK GANGES",
-      "status": "Navegando",
-      "status_class": "navegando",
-      "eta": "ETA 28/12 03:09 BRT",
-      "detalhe": "26,2 NM a 15,8 nós rumo a Imbituba (BRRIG) · ~1,7h restantes · próximo marco: 1h"
-    },
-    {
       "navio": "CARDIFF",
       "status": "Navegando",
       "status_class": "navegando",
-      "eta": "ETA 28/12 04:50 BRT",
-      "detalhe": "40,8 NM a 12,2 nós rumo a Imbituba (BRIBB) · ~3,3h restantes · próximo marco: 3h"
+      "eta": "ETA 28/12 04:54 BRT",
+      "detalhe": "38,3 NM a 12,0 nós rumo a Imbituba (BRIBB) · ~3,2h restantes · próximo marco: 3h"
     }
   ]
 }

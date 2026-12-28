@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 01:54 BRT",
+  "updated_at": "28/12/2026 02:09 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -10,22 +10,22 @@
       "hab": 13,
       "disponiveis": [
         {
-          "label": "CFC 3005",
-          "tipo": "norm."
+          "label": "CFC 3054",
+          "tipo": "acum."
         },
         {
-          "label": "BAL 3010",
-          "tipo": "norm."
+          "label": "BAL 3053",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC 3009",
-          "tipo": "norm."
+          "label": "CFC 3054",
+          "tipo": "acum."
         },
         {
-          "label": "BAL 3011",
-          "tipo": "norm."
+          "label": "BAL 3053",
+          "tipo": "acum."
         }
       ]
     },
@@ -37,22 +37,22 @@
       "hab": 13,
       "disponiveis": [
         {
-          "label": "CFC 3009",
+          "label": "CFC 3005",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3011",
-          "tipo": "norm."
+          "label": "BAL 3010",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC 3010",
+          "label": "CFC 3009",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3020",
-          "tipo": "norm."
+          "label": "BAL 3010",
+          "tipo": "acum."
         }
       ]
     },
@@ -91,17 +91,17 @@
       "hab": 7,
       "disponiveis": [
         {
-          "label": "CFC 3020",
+          "label": "CFC 3009",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3002",
+          "label": "BAL 3044",
           "tipo": "acum."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC 3053",
+          "label": "CFC 3020",
           "tipo": "norm."
         },
         {
@@ -118,12 +118,12 @@
       "hab": 7,
       "disponiveis": [
         {
-          "label": "CFC 3021",
+          "label": "CFC 3011",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3029",
-          "tipo": "norm."
+          "label": "BAL 3021",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
@@ -155,11 +155,11 @@
       ],
       "habilitados": [
         {
-          "label": "PLCa 3056",
-          "tipo": "norm."
+          "label": "PLCa 3057",
+          "tipo": "acum."
         },
         {
-          "label": "PLCa 3057",
+          "label": "PLCa 3056",
           "tipo": "norm."
         }
       ]
@@ -172,12 +172,12 @@
       "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3031",
+          "label": "CFC 3020",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3045",
-          "tipo": "norm."
+          "label": "BAL 3051",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
@@ -199,12 +199,12 @@
       "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3039",
+          "label": "CFC 3029",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3046",
-          "tipo": "norm."
+          "label": "BAL 3002",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
@@ -226,12 +226,12 @@
       "hab": 6,
       "disponiveis": [
         {
-          "label": "PLCa 3004",
+          "label": "PLCa 3001",
           "tipo": "acum."
         },
         {
-          "label": "PLCa 3044",
-          "tipo": "norm."
+          "label": "PLCa 3004",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
@@ -257,14 +257,14 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL 3005",
+          "label": "BAL 3054",
           "tipo": "acum."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3053",
+          "tipo": "acum."
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -280,11 +280,11 @@
       "hab": 5,
       "disponiveis": [
         {
-          "label": "CFC 3011",
+          "label": "CFC 3016",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3009",
+          "label": "BAL 3005",
           "tipo": "acum."
         }
       ],
@@ -333,8 +333,8 @@
       "navio": "CARDIFF",
       "status": "Navegando",
       "status_class": "navegando",
-      "eta": "ETA 28/12 04:54 BRT",
-      "detalhe": "38,3 NM a 12,0 nós rumo a Imbituba (BRIBB) · ~3,2h restantes · próximo marco: 3h"
+      "eta": "ETA 28/12 04:52 BRT",
+      "detalhe": "32,7 NM a 12,1 nós rumo a Imbituba (BRIBB) · ~2,7h restantes · próximo marco: 2h"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 21:11 BRT",
+  "updated_at": "27/12/2026 21:23 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 6,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "CFC 3054",
@@ -15,6 +15,33 @@
         },
         {
           "label": "BAL 3053",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3054",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3053",
+          "tipo": "acum."
+        }
+      ]
+    },
+    {
+      "periodo": "28/12 07-13",
+      "navio": "KAI RUI",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 8,
+      "disponiveis": [
+        {
+          "label": "CFC 3005",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3010",
           "tipo": "acum."
         }
       ],
@@ -31,37 +58,10 @@
     },
     {
       "periodo": "28/12 07-13",
-      "navio": "KAI RUI",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 6,
-      "disponiveis": [
-        {
-          "label": "CFC 3005",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL 3010",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3053",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "28/12 07-13",
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 6,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "PLCa 3016",
@@ -74,12 +74,12 @@
       ],
       "habilitados": [
         {
-          "label": "PLCa 3050",
+          "label": "PLCa 3049",
           "tipo": "norm."
         },
         {
-          "label": "PLCa 3057",
-          "tipo": "acum."
+          "label": "PLCa 3050",
+          "tipo": "norm."
         }
       ]
     },

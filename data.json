@@ -1,88 +1,7 @@
 {
-  "updated_at": "28/12/2026 18:14 BRT",
+  "updated_at": "28/12/2026 20:05 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
-    {
-      "periodo": "28/12 01-07",
-      "navio": "OSHIMA JAPAN",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 8,
-      "disponiveis": [
-        {
-          "label": "CFC 3010",
-          "tipo": "acum."
-        },
-        {
-          "label": "BAL 3009",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3053",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "28/12 01-07",
-      "navio": "KAI RUI",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 8,
-      "disponiveis": [
-        {
-          "label": "CFC 3016",
-          "tipo": "acum."
-        },
-        {
-          "label": "BAL 3049",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "28/12 01-07",
-      "navio": "CARDIFF",
-      "carga": "Contêiner",
-      "faina": "F6",
-      "hab": 8,
-      "disponiveis": [
-        {
-          "label": "PLCa 3054",
-          "tipo": "norm."
-        },
-        {
-          "label": "PLCa 3019",
-          "tipo": "norm."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "PLCa 3054",
-          "tipo": "norm."
-        },
-        {
-          "label": "PLCa 3016",
-          "tipo": "norm."
-        }
-      ]
-    },
     {
       "periodo": "29/12 07-13",
       "navio": "OSHIMA JAPAN",
@@ -95,7 +14,7 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL 3044",
+          "label": "BAL 3011",
           "tipo": "acum."
         }
       ],
@@ -105,7 +24,7 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL 3051",
+          "label": "BAL 3009",
           "tipo": "norm."
         }
       ]
@@ -122,7 +41,7 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL 3011",
+          "label": "BAL 3020",
           "tipo": "acum."
         }
       ],
@@ -132,8 +51,8 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3056",
+          "tipo": "acum."
         }
       ]
     },
@@ -145,22 +64,22 @@
       "hab": 8,
       "disponiveis": [
         {
-          "label": "PLCa 3030",
+          "label": "PLCa 3041",
           "tipo": "norm."
         },
         {
-          "label": "PLCa 3041",
+          "label": "PLCa 3044",
           "tipo": "norm."
         }
       ],
       "habilitados": [
         {
-          "label": "PLCa 3057",
-          "tipo": "acum."
+          "label": "PLCa 3041",
+          "tipo": "norm."
         },
         {
-          "label": "PLCa 3056",
-          "tipo": "norm."
+          "label": "PLCa 3057",
+          "tipo": "acum."
         }
       ]
     },
@@ -169,7 +88,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "PLCa 3001",
@@ -182,8 +101,8 @@
       ],
       "habilitados": [
         {
-          "label": "PLCa [EM BRANCO]",
-          "tipo": ""
+          "label": "PLCa 3058",
+          "tipo": "norm."
         },
         {
           "label": "PLCa [EM BRANCO]",
@@ -196,15 +115,15 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 2,
+      "hab": 3,
       "disponiveis": [
         {
-          "label": "PLCa 3016",
+          "label": "PLCa 3019",
           "tipo": "acum."
         },
         {
-          "label": "PLCa 3049",
-          "tipo": "norm."
+          "label": "PLCa 3030",
+          "tipo": "acum."
         }
       ],
       "habilitados": [

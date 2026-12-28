@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12/2026 17:02 BRT",
+  "updated_at": "28/12/2026 17:07 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 11,
+      "hab": 12,
       "disponiveis": [
         {
           "label": "CFC 3030",
@@ -34,7 +34,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 11,
+      "hab": 12,
       "disponiveis": [
         {
           "label": "CFC 3031",
@@ -61,7 +61,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 11,
+      "hab": 12,
       "disponiveis": [
         {
           "label": "PLCa 3001",
@@ -128,8 +128,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3041",
-          "tipo": "norm."
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",

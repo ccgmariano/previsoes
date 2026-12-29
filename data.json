@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 18:05 BRT",
+  "updated_at": "29/12/2026 18:11 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 9,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3044",
@@ -24,8 +24,8 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3051",
+          "tipo": "norm. (C)"
         }
       ]
     },
@@ -34,7 +34,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 9,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3011",
@@ -61,7 +61,7 @@
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
-      "hab": 9,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "BAL 3050",
@@ -104,7 +104,7 @@
       "navio": "OLYMPIA LOGGER",
       "carga": "Farelo de Milho",
       "faina": "F12",
-      "hab": 9,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3020",
@@ -131,7 +131,7 @@
       "navio": "OLYMPIA LOGGER",
       "carga": "Farelo de Milho",
       "faina": "F12",
-      "hab": 9,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3021",
@@ -144,7 +144,7 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3051",
+          "label": "CFC 3049",
           "tipo": "norm. (C)"
         },
         {

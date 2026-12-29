@@ -427,5 +427,13 @@
       "eta": "Atracado em Imbituba",
       "detalhe": "Berço 02 · VG 14"
     }
-  ]
+  ],
+  "acertos": {
+    "pct": 72.0,
+    "hits": 18,
+    "total": 25,
+    "periods": 4,
+    "window_days": 7,
+    "updated_at": "29/12 19:42 BRT"
+  }
 }

@@ -1,94 +1,13 @@
 {
-  "updated_at": "29/12/2026 17:17 BRT",
+  "updated_at": "29/12/2026 18:05 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
-    {
-      "periodo": "29/12 19-01",
-      "navio": "OSHIMA JAPAN",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 6,
-      "disponiveis": [
-        {
-          "label": "CFC 3053",
-          "tipo": "acum."
-        },
-        {
-          "label": "BAL 3016",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3053",
-          "tipo": "acum."
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "29/12 19-01",
-      "navio": "KAI RUI",
-      "carga": "Uréia",
-      "faina": "F12",
-      "hab": 6,
-      "disponiveis": [
-        {
-          "label": "CFC 3054",
-          "tipo": "acum."
-        },
-        {
-          "label": "BAL 3051",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3039",
-          "tipo": "norm."
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "29/12 19-01",
-      "navio": "CARDIFF",
-      "carga": "Contêiner",
-      "faina": "F6",
-      "hab": 6,
-      "disponiveis": [
-        {
-          "label": "PLCa 3019",
-          "tipo": "acum."
-        },
-        {
-          "label": "PLCa 3030",
-          "tipo": "acum."
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "PLCa 3019",
-          "tipo": "acum."
-        },
-        {
-          "label": "PLCa 3016",
-          "tipo": "norm."
-        }
-      ]
-    },
     {
       "periodo": "29/12 01-07",
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 11,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "CFC 3044",
@@ -102,7 +21,7 @@
       "habilitados": [
         {
           "label": "CFC 3029",
-          "tipo": "acum."
+          "tipo": "norm."
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -115,7 +34,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 11,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "CFC 3011",
@@ -142,28 +61,28 @@
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
-      "hab": 11,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "BAL 3050",
           "tipo": "acum."
         },
         {
-          "label": "CFP 3045",
+          "label": "CFP 3030",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3054",
           "tipo": "acum."
         },
         {
           "label": "CFP 3055",
           "tipo": "acum."
-        },
-        {
-          "label": "CFP 3005",
-          "tipo": "norm."
         }
       ],
       "habilitados": [
         {
-          "label": "BAL 3051",
+          "label": "BAL 3050",
           "tipo": "acum."
         },
         {
@@ -185,14 +104,14 @@
       "navio": "OLYMPIA LOGGER",
       "carga": "Farelo de Milho",
       "faina": "F12",
-      "hab": 11,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "CFC 3020",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3031",
+          "label": "BAL 3045",
           "tipo": "norm."
         }
       ],
@@ -212,21 +131,21 @@
       "navio": "OLYMPIA LOGGER",
       "carga": "Farelo de Milho",
       "faina": "F12",
-      "hab": 11,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "CFC 3021",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3039",
+          "label": "BAL 3047",
           "tipo": "norm."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3051",
+          "tipo": "norm. (C)"
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -239,7 +158,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3010",
@@ -266,23 +185,23 @@
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
-          "label": "BAL 3001",
-          "tipo": "norm."
-        },
-        {
-          "label": "CFP 3047",
-          "tipo": "norm."
-        },
-        {
-          "label": "CFP 3002",
-          "tipo": "norm."
-        },
-        {
-          "label": "CFP 3056",
+          "label": "BAL 3051",
           "tipo": "acum."
+        },
+        {
+          "label": "CFP 3046",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3005",
+          "tipo": "norm."
+        },
+        {
+          "label": "CFP 3009",
+          "tipo": "norm."
         }
       ],
       "habilitados": [
@@ -309,14 +228,14 @@
       "navio": "OLYMPIA LOGGER",
       "carga": "Farelo de Milho",
       "faina": "F12",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
-          "label": "CFC 3046",
+          "label": "CFC 3031",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3009",
+          "label": "BAL 3001",
           "tipo": "acum."
         }
       ],
@@ -339,11 +258,11 @@
       "hab": 4,
       "disponiveis": [
         {
-          "label": "CFC 3016",
+          "label": "CFC 3019",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3054",
+          "label": "BAL 3016",
           "tipo": "acum."
         }
       ],
@@ -366,11 +285,11 @@
       "hab": 4,
       "disponiveis": [
         {
-          "label": "BAL 3051",
+          "label": "BAL 3053",
           "tipo": "acum."
         },
         {
-          "label": "CFP 3030",
+          "label": "CFP 3056",
           "tipo": "acum."
         },
         {
@@ -409,11 +328,108 @@
       "hab": 4,
       "disponiveis": [
         {
-          "label": "CFC 3019",
+          "label": "CFC 3039",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3002",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "30/12 19-01",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 2,
+      "disponiveis": [
+        {
+          "label": "CFC 3020",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3053",
+          "label": "BAL 3044",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "30/12 19-01",
+      "navio": "INDONESIAN BULKER",
+      "carga": "Tora de Madeira",
+      "faina": "F5",
+      "hab": 2,
+      "disponiveis": [
+        {
+          "label": "BAL 3054",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3045",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3050",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3011",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "BAL 3055",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "30/12 19-01",
+      "navio": "OLYMPIA LOGGER",
+      "carga": "Farelo de Milho",
+      "faina": "F12",
+      "hab": 2,
+      "disponiveis": [
+        {
+          "label": "CFC 3029",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3021",
           "tipo": "acum."
         }
       ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 15:37 BRT",
+  "updated_at": "29/12/2026 15:52 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -88,7 +88,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "CFC 3044",
@@ -115,7 +115,7 @@
       "navio": "KAI RUI",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "CFC 3011",
@@ -142,7 +142,7 @@
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "PLCa 3050",
@@ -159,8 +159,8 @@
           "tipo": "acum."
         },
         {
-          "label": "PLCa [EM BRANCO]",
-          "tipo": ""
+          "label": "PLCa 3056",
+          "tipo": "acum."
         }
       ]
     },
@@ -169,7 +169,7 @@
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "BAL 3002",
@@ -212,7 +212,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "CFC 3020",
@@ -239,7 +239,7 @@
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "BAL 3001",
@@ -282,7 +282,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 3,
+      "hab": 4,
       "disponiveis": [
         {
           "label": "CFC 3016",
@@ -309,7 +309,7 @@
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
-      "hab": 3,
+      "hab": 4,
       "disponiveis": [
         {
           "label": "BAL 3051",

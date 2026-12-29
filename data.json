@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 14:11 BRT",
+  "updated_at": "29/12/2026 14:31 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -165,6 +165,49 @@
       ]
     },
     {
+      "periodo": "29/12 01-07",
+      "navio": "INDONESIAN BULKER",
+      "carga": "Tora de Madeira",
+      "faina": "F5",
+      "hab": 6,
+      "disponiveis": [
+        {
+          "label": "BAL 3002",
+          "tipo": "norm."
+        },
+        {
+          "label": "CFP 3045",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3055",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3005",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
       "periodo": "30/12 07-13",
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
@@ -186,8 +229,51 @@
           "tipo": "acum."
         },
         {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "30/12 07-13",
+      "navio": "INDONESIAN BULKER",
+      "carga": "Tora de Madeira",
+      "faina": "F5",
+      "hab": 5,
+      "disponiveis": [
+        {
+          "label": "BAL 3001",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3046",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3009",
+          "tipo": "norm."
+        },
+        {
+          "label": "CFP 3010",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
           "label": "BAL 3058",
           "tipo": "acum."
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
         }
       ]
     },
@@ -199,7 +285,7 @@
       "hab": 3,
       "disponiveis": [
         {
-          "label": "CFC 3010",
+          "label": "CFC 3016",
           "tipo": "norm."
         },
         {
@@ -214,6 +300,49 @@
         },
         {
           "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "30/12 13-19",
+      "navio": "INDONESIAN BULKER",
+      "carga": "Tora de Madeira",
+      "faina": "F5",
+      "hab": 3,
+      "disponiveis": [
+        {
+          "label": "BAL 3051",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3030",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3019",
+          "tipo": "norm."
+        },
+        {
+          "label": "CFP 3031",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
           "tipo": ""
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 08:39 BRT · Verificado às 09:45 (sem alterações)",
+  "updated_at": "29/12/2026 10:02 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -166,18 +166,72 @@
     },
     {
       "periodo": "29/12 01-07",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 5,
+      "disponiveis": [
+        {
+          "label": "CFC 3044",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3021",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "29/12 01-07",
+      "navio": "KAI RUI",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 5,
+      "disponiveis": [
+        {
+          "label": "CFC 3011",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3029",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "29/12 01-07",
       "navio": "CARDIFF",
       "carga": "Contêiner",
       "faina": "F6",
       "hab": 5,
       "disponiveis": [
         {
-          "label": "PLCa 3044",
+          "label": "PLCa 3049",
           "tipo": "norm."
         },
         {
-          "label": "PLCa 3049",
-          "tipo": "norm."
+          "label": "PLCa 3057",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
@@ -187,6 +241,33 @@
         },
         {
           "label": "PLCa [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "30/12 07-13",
+      "navio": "OSHIMA JAPAN",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 4,
+      "disponiveis": [
+        {
+          "label": "CFC 3004",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3001",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3020",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL [EM BRANCO]",
           "tipo": ""
         }
       ]

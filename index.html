@@ -98,6 +98,20 @@
       box-shadow: 0 0 8px var(--acum);
     }
 
+    .accuracy-pill {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(96, 165, 250, 0.32);
+      border-radius: 999px;
+      padding: 3px 9px;
+      white-space: nowrap;
+    }
+
     .updated {
       font-size: 0.8rem;
       color: var(--muted);
@@ -507,6 +521,7 @@
       <div class="brand-row">
         <h1>Previsões</h1>
         <span class="live-pill"><span class="live-dot"></span>Conferentes</span>
+        <span class="accuracy-pill" id="accuracy-pill"></span>
       </div>
       <div class="updated">
         <div>Atualizado em <strong id="updated-at">—</strong></div>
@@ -765,6 +780,17 @@
         const [baseUpdated, verifPart] = rawUpdated.split(" · Verificado");
         document.getElementById("updated-at").textContent = baseUpdated;
         document.getElementById("verified-at").textContent = verifPart ? `Verificado${verifPart}` : "";
+
+        const accEl = document.getElementById("accuracy-pill");
+        const acc = data.acertos;
+        if (accEl && acc && Number(acc.total) > 0) {
+          const pctStr = Number(acc.pct).toFixed(1).replace(".", ",").replace(",0", "");
+          accEl.textContent = `Precisão ${acc.window_days || 7}d: ${pctStr}% (${acc.hits}/${acc.total})`;
+          accEl.title = `Auditoria automática · ${acc.periods || 0} período(s) · Atualizado ${acc.updated_at || ""}`;
+          accEl.style.display = "inline-flex";
+        } else if (accEl) {
+          accEl.style.display = "none";
+        }
 
         const rows = data.escala || [];
         const firstPeriod = rows.length ? rows[0].periodo : "";

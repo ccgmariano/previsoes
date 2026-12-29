@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 17:01 BRT",
+  "updated_at": "29/12/2026 17:07 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -95,7 +95,7 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL 3021",
+          "label": "BAL 3029",
           "tipo": "acum."
         }
       ],
@@ -105,8 +105,35 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL 3056",
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "29/12 01-07",
+      "navio": "KAI RUI",
+      "carga": "Uréia",
+      "faina": "F12",
+      "hab": 10,
+      "disponiveis": [
+        {
+          "label": "CFC 3011",
           "tipo": "acum."
+        },
+        {
+          "label": "BAL 3049",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3057",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
         }
       ]
     },
@@ -161,18 +188,45 @@
       "hab": 10,
       "disponiveis": [
         {
-          "label": "CFC 3011",
+          "label": "CFC 3020",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3029",
-          "tipo": "acum."
+          "label": "BAL 3031",
+          "tipo": "norm."
         }
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
+          "label": "CFC 3056",
           "tipo": "acum."
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "29/12 01-07",
+      "navio": "OLYMPIA LOGGER",
+      "carga": "Farelo de Milho",
+      "faina": "F12",
+      "hab": 10,
+      "disponiveis": [
+        {
+          "label": "CFC 3021",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3039",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -188,7 +242,7 @@
       "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3020",
+          "label": "CFC 3010",
           "tipo": "acum."
         },
         {
@@ -219,16 +273,16 @@
           "tipo": "norm."
         },
         {
-          "label": "CFP 3009",
+          "label": "CFP 3047",
           "tipo": "norm."
         },
         {
-          "label": "CFP 3031",
+          "label": "CFP 3002",
           "tipo": "norm."
         },
         {
-          "label": "CFP 3039",
-          "tipo": "norm."
+          "label": "CFP 3056",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
@@ -258,11 +312,11 @@
       "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3010",
+          "label": "CFC 3046",
           "tipo": "norm."
         },
         {
-          "label": "BAL 3046",
+          "label": "BAL 3009",
           "tipo": "acum."
         }
       ],
@@ -286,7 +340,7 @@
       "disponiveis": [
         {
           "label": "CFC 3016",
-          "tipo": "norm."
+          "tipo": "acum."
         },
         {
           "label": "BAL 3054",
@@ -320,11 +374,11 @@
           "tipo": "acum."
         },
         {
-          "label": "CFP 3047",
+          "label": "CFP 3057",
           "tipo": "norm."
         },
         {
-          "label": "CFP 3049",
+          "label": "CFP 3058",
           "tipo": "norm."
         }
       ],
@@ -356,7 +410,7 @@
       "disponiveis": [
         {
           "label": "CFC 3019",
-          "tipo": "norm."
+          "tipo": "acum."
         },
         {
           "label": "BAL 3053",

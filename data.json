@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 13:10 BRT · Verificado às 13:41 (sem alterações)",
+  "updated_at": "29/12/2026 14:11 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -196,7 +196,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 2,
+      "hab": 3,
       "disponiveis": [
         {
           "label": "CFC 3010",
@@ -209,8 +209,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3046",
+          "tipo": "acum."
         },
         {
           "label": "BAL [EM BRANCO]",

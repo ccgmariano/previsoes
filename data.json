@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 10:55 BRT",
+  "updated_at": "29/12/2026 11:13 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -68,7 +68,7 @@
           "tipo": "acum."
         },
         {
-          "label": "PLCa 3041",
+          "label": "PLCa 3058",
           "tipo": "norm."
         }
       ],
@@ -227,7 +227,7 @@
       "disponiveis": [
         {
           "label": "PLCa 3049",
-          "tipo": "norm."
+          "tipo": "acum."
         },
         {
           "label": "PLCa 3057",

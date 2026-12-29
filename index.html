@@ -783,7 +783,7 @@
 
         const accEl = document.getElementById("accuracy-pill");
         const acc = data.acertos;
-        if (accEl && acc && Number(acc.total) > 0) {
+        if (accEl && acc && Number(acc.total) > 0 && Number(acc.pct) > 85) {
           const pctStr = Number(acc.pct).toFixed(1).replace(".", ",").replace(",0", "");
           accEl.textContent = `Precisão ${acc.window_days || 7}d: ${pctStr}% (${acc.hits}/${acc.total})`;
           accEl.title = `Auditoria automática · ${acc.periods || 0} período(s) · Atualizado ${acc.updated_at || ""}`;

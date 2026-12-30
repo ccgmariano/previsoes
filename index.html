@@ -226,6 +226,18 @@
       white-space: nowrap;
     }
 
+    .op-tag {
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      white-space: nowrap;
+      letter-spacing: 0.02em;
+    }
+
     .hab-badge {
       font-size: 0.74rem;
       font-weight: 600;
@@ -804,6 +816,7 @@
                 <span class="vessel-label">${escapeHtml(row.navio)}</span>
                 ${row.carga ? `<span class="cargo-tag">${escapeHtml(row.carga)}</span>` : ""}
                 <span class="faina-tag">${escapeHtml(row.faina)}</span>
+                ${row.operador ? `<span class="op-tag">${escapeHtml(row.operador)}</span>` : ""}
               </div>
               <span class="hab-badge">${escapeHtml(row.hab)} hab.</span>
             </div>
@@ -829,6 +842,7 @@
                 <span class="vessel-label">${escapeHtml(row.navio)}</span>
                 ${row.carga ? `<span class="cargo-tag">${escapeHtml(row.carga)}</span>` : ""}
                 <span class="faina-tag">${escapeHtml(row.faina)}</span>
+                ${row.operador ? `<span class="op-tag">${escapeHtml(row.operador)}</span>` : ""}
               </div>
             </td>
             <td class="center">${escapeHtml(row.hab)}</td>

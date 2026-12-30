@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/12/2026 16:13 BRT",
+  "updated_at": "30/12/2026 16:26 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -7,7 +7,7 @@
       "navio": "OSHIMA JAPAN",
       "carga": "Uréia",
       "faina": "F12",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3029",
@@ -20,12 +20,12 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
-          "tipo": "acum."
+          "label": "CFC 3049",
+          "tipo": "norm."
         },
         {
-          "label": "BAL 3055",
-          "tipo": "acum. (C)"
+          "label": "BAL 3056",
+          "tipo": "acum."
         }
       ]
     },
@@ -34,7 +34,7 @@
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "BAL 3051",
@@ -77,7 +77,7 @@
       "navio": "OLYMPIA LOGGER",
       "carga": "Farelo de Milho",
       "faina": "F12",
-      "hab": 9,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3031",
@@ -90,12 +90,12 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3056",
+          "label": "CFC 3057",
           "tipo": "acum."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3055",
+          "tipo": "acum. (C)"
         }
       ]
     },
@@ -265,19 +265,46 @@
       ],
       "habilitados": [
         {
-          "label": "BAL 3057",
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "31/12 13-19",
+      "navio": "OLYMPIA LOGGER",
+      "carga": "Farelo de Milho",
+      "faina": "F12",
+      "hab": 3,
+      "disponiveis": [
+        {
+          "label": "CFC 3044",
+          "tipo": "norm."
+        },
+        {
+          "label": "BAL 3051",
           "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3057",
+          "tipo": "norm."
         },
         {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
-        },
-        {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
-        },
-        {
-          "label": "CFP [EM BRANCO]",
+          "label": "BAL [EM BRANCO]",
           "tipo": ""
         }
       ]
@@ -299,6 +326,6 @@
     "total": 41,
     "periods": 6,
     "window_days": 7,
-    "updated_at": "30/12 16:13 BRT"
+    "updated_at": "30/12 16:26 BRT"
   }
 }

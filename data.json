@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/12/2026 17:45 BRT",
+  "updated_at": "30/12/2026 17:58 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -8,7 +8,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 12,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "BAL 3051",
@@ -29,7 +29,7 @@
       ],
       "habilitados": [
         {
-          "label": "BAL 3051",
+          "label": "BAL 3004",
           "tipo": "acum."
         },
         {
@@ -37,7 +37,7 @@
           "tipo": "acum."
         },
         {
-          "label": "CFP 3004",
+          "label": "CFP 3030",
           "tipo": "acum."
         },
         {
@@ -52,7 +52,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "GRANÉIS",
-      "hab": 12,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3019",
@@ -80,7 +80,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "ILP",
-      "hab": 12,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3029",
@@ -93,8 +93,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
-          "tipo": "acum."
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -108,7 +108,7 @@
       "carga": "Coque",
       "faina": "F11",
       "operador": "ILP",
-      "hab": 12,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3047",
@@ -125,8 +125,8 @@
           "tipo": "norm."
         },
         {
-          "label": "BAL 3056",
-          "tipo": "acum."
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
         }
       ]
     },
@@ -157,8 +157,8 @@
       ],
       "habilitados": [
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3056",
+          "tipo": "norm."
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -197,8 +197,8 @@
           "tipo": "acum."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3057",
+          "tipo": "acum."
         }
       ]
     },
@@ -291,6 +291,6 @@
     "total": 41,
     "periods": 6,
     "window_days": 7,
-    "updated_at": "30/12 17:45 BRT"
+    "updated_at": "30/12 17:58 BRT"
   }
 }

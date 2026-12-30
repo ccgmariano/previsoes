@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/12/2026 10:27 BRT",
+  "updated_at": "30/12/2026 10:46 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -37,19 +37,19 @@
       "hab": 3,
       "disponiveis": [
         {
-          "label": "BAL 3053",
-          "tipo": "acum."
-        },
-        {
-          "label": "CFP 3010",
-          "tipo": "norm."
-        },
-        {
-          "label": "CFP 3044",
+          "label": "BAL 3010",
           "tipo": "norm."
         },
         {
           "label": "CFP 3047",
+          "tipo": "norm."
+        },
+        {
+          "label": "CFP 3052",
+          "tipo": "norm."
+        },
+        {
+          "label": "CFP 3058",
           "tipo": "norm."
         }
       ],
@@ -92,6 +92,33 @@
         {
           "label": "CFC 3058",
           "tipo": "acum."
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "30/12 13-19",
+      "navio": "OLYMPIA LOGGER",
+      "carga": "Farelo de Milho",
+      "faina": "F12",
+      "hab": 3,
+      "disponiveis": [
+        {
+          "label": "CFC 3053",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3044",
+          "tipo": "norm."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -146,8 +173,8 @@
           "tipo": "acum."
         },
         {
-          "label": "CFP 3052",
-          "tipo": "norm."
+          "label": "CFP 3056",
+          "tipo": "acum."
         }
       ],
       "habilitados": [
@@ -205,7 +232,7 @@
       "disponiveis": [
         {
           "label": "BAL 3002",
-          "tipo": "norm."
+          "tipo": "acum."
         },
         {
           "label": "CFP 3046",
@@ -274,11 +301,11 @@
       "hab": 2,
       "disponiveis": [
         {
-          "label": "CFC 3053",
+          "label": "CFC 3016",
           "tipo": "acum."
         },
         {
-          "label": "BAL 3019",
+          "label": "BAL 3053",
           "tipo": "acum."
         }
       ],
@@ -310,6 +337,6 @@
     "total": 25,
     "periods": 4,
     "window_days": 7,
-    "updated_at": "30/12 10:27 BRT"
+    "updated_at": "30/12 10:46 BRT"
   }
 }

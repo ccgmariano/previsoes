@@ -805,14 +805,28 @@
       });
     }
 
-    async function load() {
+    const LIVE_DATA_URL = "https://storage.googleapis.com/previsoes-ogmo-live/data.json";
+    let lastLoadTs = 0;
+
+    async function fetchEscalaJson(ts) {
+      try {
+        const liveRes = await fetch(`${LIVE_DATA_URL}?t=${ts}`, { cache: "no-store" });
+        if (liveRes && liveRes.ok) {
+          return await liveRes.json();
+        }
+      } catch (_) {}
+      const fallbackRes = await fetch(`./data.json?t=${ts}`, { cache: "no-store" });
+      return await fallbackRes.json();
+    }
+
+    async function load(silent = false) {
       try {
         const ts = Date.now();
-        const [escalaRes, chegadasRes] = await Promise.all([
-          fetch(`./data.json?t=${ts}`, { cache: "no-store" }),
+        lastLoadTs = ts;
+        const [data, chegadasRes] = await Promise.all([
+          fetchEscalaJson(ts),
           fetch(`${CHEGADAS_JSON_URL}?t=${ts}`, { cache: "no-store" }).catch(() => null)
         ]);
-        const data = await escalaRes.json();
         let ships = data.chegadas || [];
         if (chegadasRes && chegadasRes.ok) {
           try {
@@ -905,12 +919,22 @@
 
         document.getElementById("chegadas-note").textContent = "";
       } catch (err) {
-        document.getElementById("escala-cards").innerHTML =
-          '<div class="period-card"><span class="detail">Erro ao carregar os dados.</span></div>';
+        if (!silent) {
+          document.getElementById("escala-cards").innerHTML =
+            '<div class="period-card"><span class="detail">Erro ao carregar os dados.</span></div>';
+        }
       }
     }
 
-    load();
+    load(false);
+    setInterval(() => {
+      if (!document.hidden) load(true);
+    }, 30000);
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden && (Date.now() - lastLoadTs) > 15000) {
+        load(true);
+      }
+    });
   </script>
 </body>
 </html>

@@ -260,11 +260,11 @@
       background: var(--surface-2);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 9px 11px;
+      padding: 8px 9px;
     }
 
     .scenario-label {
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -273,28 +273,30 @@
     }
 
     .slot-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 8px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px 6px;
       align-items: center;
     }
 
     .slot {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 3px;
+      min-width: 0;
       white-space: nowrap;
     }
 
     .code {
-      display: inline-block;
+      display: inline-flex;
+      align-items: baseline;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.84rem;
+      font-size: 0.74rem;
       font-weight: 600;
       background: var(--chip-bg);
       border: 1px solid var(--chip-border);
-      border-radius: 7px;
-      padding: 3px 8px;
+      border-radius: 6px;
+      padding: 2px 5px;
       color: #dbe8f8;
       white-space: nowrap;
     }
@@ -306,11 +308,25 @@
       font-weight: 500;
     }
 
+    .code.unhab {
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.14);
+      border-color: rgba(245, 158, 11, 0.48);
+    }
+
+    .hab-choice {
+      font-size: 0.65rem;
+      font-weight: 500;
+      color: #93c5fd;
+      margin-left: 3px;
+    }
+
     .tag {
-      font-size: 0.72rem;
+      font-size: 0.64rem;
       font-weight: 600;
       border-radius: 5px;
-      padding: 1px 5px;
+      padding: 1px 4px;
+      flex-shrink: 0;
     }
 
     .tag.acum {
@@ -321,6 +337,18 @@
     .tag.norm {
       color: var(--norm);
       background: var(--norm-bg);
+    }
+
+    @media (min-width: 860px) {
+      .slot-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 8px;
+      }
+      .slot { gap: 5px; }
+      .code { font-size: 0.82rem; padding: 3px 7px; }
+      .hab-choice { font-size: 0.72rem; }
+      .tag { font-size: 0.71rem; padding: 1px 5px; }
     }
 
     /* Desktop Table (hidden on mobile) */
@@ -591,9 +619,15 @@
     function renderSlots(slots) {
       if (!slots || !slots.length) return '<span class="detail">—</span>';
       return '<div class="slot-list">' + slots.map(s => {
-        const isBlank = String(s.label).includes("EM BRANCO");
-        const tag = s.tipo ? `<span class="tag ${s.tipo === 'acum.' ? 'acum' : 'norm'}">${escapeHtml(s.tipo)}</span>` : "";
-        return `<span class="slot"><span class="code ${isBlank ? 'blank' : ''}">${escapeHtml(s.label)}</span>${tag}</span>`;
+        const label = String(s.label || "");
+        const isBlank = label.includes("EM BRANCO");
+        const isUnhab = !isBlank && s.hab === false;
+        const codeCls = isBlank ? "blank" : (isUnhab ? "unhab" : "");
+        const habTagHtml = (!isBlank && s.hab_tag)
+          ? `<span class="hab-choice">${escapeHtml(s.hab_tag)}</span>`
+          : "";
+        const tag = s.tipo ? `<span class="tag ${String(s.tipo).startsWith('acum') ? 'acum' : 'norm'}">${escapeHtml(s.tipo)}</span>` : "";
+        return `<span class="slot"><span class="code ${codeCls}">${escapeHtml(label)}${habTagHtml}</span>${tag}</span>`;
       }).join("") + '</div>';
     }
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/12/2026 23:06 BRT",
+  "updated_at": "31/12/2026 02:20 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -8,22 +8,22 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 8,
+      "hab": 12,
       "disponiveis": [
         {
-          "label": "BAL 3053",
-          "tipo": "acum."
-        },
-        {
-          "label": "CFP 3010",
-          "tipo": "acum."
-        },
-        {
-          "label": "CFP 3044",
+          "label": "BAL 3005",
           "tipo": "acum."
         },
         {
           "label": "CFP 3045",
+          "tipo": "norm."
+        },
+        {
+          "label": "CFP 3047",
+          "tipo": "norm."
+        },
+        {
+          "label": "CFP 3055",
           "tipo": "norm."
         }
       ],
@@ -33,11 +33,11 @@
           "tipo": "acum."
         },
         {
-          "label": "CFP 3044",
-          "tipo": "acum."
+          "label": "CFP 3055",
+          "tipo": "norm."
         },
         {
-          "label": "CFP 3055",
+          "label": "CFP 3011",
           "tipo": "norm."
         },
         {
@@ -51,8 +51,8 @@
       "navio": "OLYMPIA LOGGER",
       "carga": "Farelo de Milho",
       "faina": "F12",
-      "operador": "GRANÉIS",
-      "hab": 8,
+      "operador": "ILP",
+      "hab": 12,
       "disponiveis": [
         {
           "label": "CFC 3039",
@@ -65,11 +65,67 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3053",
+          "label": "CFC 3039",
           "tipo": "acum."
         },
         {
           "label": "BAL 3016",
+          "tipo": "acum."
+        }
+      ]
+    },
+    {
+      "periodo": "31/12 07-13",
+      "navio": "PAIWAN FORTUNE",
+      "carga": "Coque",
+      "faina": "F11",
+      "operador": "ILP",
+      "hab": 12,
+      "disponiveis": [
+        {
+          "label": "CFC 3052",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3044",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3053",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3044",
+          "tipo": "acum."
+        }
+      ]
+    },
+    {
+      "periodo": "31/12 07-13",
+      "navio": "OLYMPIA LOGGER",
+      "carga": "Farelo de Milho",
+      "faina": "F12",
+      "operador": "GRANÉIS",
+      "hab": 12,
+      "disponiveis": [
+        {
+          "label": "CFC 3053",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3010",
+          "tipo": "acum."
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3005",
+          "tipo": "acum."
+        },
+        {
+          "label": "BAL 3010",
           "tipo": "acum."
         }
       ]
@@ -80,7 +136,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "BAL 3054",
@@ -109,8 +165,8 @@
           "tipo": "acum."
         },
         {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
+          "label": "CFP 3058",
+          "tipo": "acum."
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -124,10 +180,10 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "GRANÉIS",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
-          "label": "CFC 3005",
+          "label": "CFC 3009",
           "tipo": "acum."
         },
         {
@@ -137,8 +193,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3058",
-          "tipo": "acum."
+          "label": "CFC 3054",
+          "tipo": "norm."
         },
         {
           "label": "BAL 3057",
@@ -163,6 +219,6 @@
     "total": 51,
     "periods": 8,
     "window_days": 7,
-    "updated_at": "30/12 23:06 BRT"
+    "updated_at": "31/12 02:20 BRT"
   }
 }

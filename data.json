@@ -136,11 +136,11 @@
     }
   ],
   "acertos": {
-    "pct": 90.2,
-    "hits": 46,
-    "total": 51,
-    "periods": 8,
+    "pct": 85.5,
+    "hits": 59,
+    "total": 69,
+    "periods": 10,
     "window_days": 7,
-    "updated_at": "31/12 11:21 BRT"
+    "updated_at": "31/12 11:48 BRT"
   }
 }

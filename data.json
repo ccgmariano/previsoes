@@ -1,130 +1,7 @@
 {
-  "updated_at": "31/12/2026 11:21 BRT",
+  "updated_at": "31/12/2026 14:31 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
-  "escala": [
-    {
-      "periodo": "31/12 13-19",
-      "navio": "INDONESIAN BULKER",
-      "carga": "Tora de Madeira",
-      "faina": "F5",
-      "operador": "ILP",
-      "hab": 14,
-      "disponiveis": [
-        {
-          "label": "BAL 3054",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP 3051",
-          "tipo": "acum.",
-          "hab": false
-        },
-        {
-          "label": "CFP 3031",
-          "tipo": "norm.",
-          "hab": false
-        },
-        {
-          "label": "CFP 3047",
-          "tipo": "norm.",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "BAL 3029",
-          "tipo": "norm.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP 3047",
-          "tipo": "norm.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP 3056",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP 3057",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        }
-      ]
-    },
-    {
-      "periodo": "31/12 13-19",
-      "navio": "OLYMPIA LOGGER",
-      "carga": "Farelo de Milho",
-      "faina": "F12",
-      "operador": "ILP",
-      "hab": 14,
-      "disponiveis": [
-        {
-          "label": "CFC 3050",
-          "tipo": "norm.",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3049",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3019",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3050",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        }
-      ]
-    },
-    {
-      "periodo": "31/12 13-19",
-      "navio": "PAIWAN FORTUNE",
-      "carga": "Coque",
-      "faina": "F11",
-      "operador": "ILP",
-      "hab": 14,
-      "disponiveis": [
-        {
-          "label": "CFC 3019",
-          "tipo": "norm.",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3029",
-          "tipo": "norm.",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3054",
-          "tipo": "volta",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3049",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        }
-      ]
-    }
-  ],
+  "escala": [],
   "chegadas_note": "",
   "chegadas": [
     {
@@ -141,6 +18,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "31/12 12:23 BRT"
+    "updated_at": "31/12 14:31 BRT"
   }
 }

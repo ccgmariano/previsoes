@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/12/2026 22:04 BRT",
+  "updated_at": "30/12/2026 23:06 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -80,7 +80,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "BAL 3054",
@@ -124,7 +124,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "GRANÉIS",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3005",
@@ -163,6 +163,6 @@
     "total": 51,
     "periods": 8,
     "window_days": 7,
-    "updated_at": "30/12 22:04 BRT"
+    "updated_at": "30/12 23:06 BRT"
   }
 }

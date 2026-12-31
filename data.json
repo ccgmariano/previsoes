@@ -1,5 +1,5 @@
 {
-  "updated_at": "31/12/2026 10:38 BRT",
+  "updated_at": "31/12/2026 10:51 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -8,7 +8,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 12,
+      "hab": 14,
       "disponiveis": [
         {
           "label": "BAL 3054",
@@ -23,21 +23,20 @@
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP 3045",
+          "label": "CFP 3031",
           "tipo": "norm.",
           "hab": false
         },
         {
-          "label": "CFP 3047",
+          "label": "CFP 3045",
           "tipo": "norm.",
-          "hab": true,
-          "hab_tag": "(0-0)"
+          "hab": false
         }
       ],
       "habilitados": [
         {
-          "label": "BAL 3029",
-          "tipo": "norm.",
+          "label": "BAL 3054",
+          "tipo": "acum.",
           "hab_tag": "(0-0)"
         },
         {
@@ -46,44 +45,12 @@
           "hab_tag": "(5-0)"
         },
         {
+          "label": "CFP 3047",
+          "tipo": "norm.",
+          "hab_tag": "(0-0)"
+        },
+        {
           "label": "CFP 3056",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "31/12 13-19",
-      "navio": "OLYMPIA LOGGER",
-      "carga": "Farelo de Milho",
-      "faina": "F12",
-      "operador": "GRANÉIS",
-      "hab": 12,
-      "disponiveis": [
-        {
-          "label": "CFC 3050",
-          "tipo": "norm.",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3049",
-          "tipo": "acum.",
-          "hab": false
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3050",
-          "tipo": "norm.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3057",
           "tipo": "acum.",
           "hab_tag": "(0-0)"
         }
@@ -95,27 +62,29 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "ILP",
-      "hab": 12,
+      "hab": 14,
       "disponiveis": [
         {
-          "label": "CFC 3052",
+          "label": "CFC 3050",
           "tipo": "norm.",
-          "hab": false
+          "hab": true,
+          "hab_tag": "(0-0)"
         },
         {
-          "label": "BAL 3031",
-          "tipo": "norm.",
-          "hab": false
+          "label": "BAL 3049",
+          "tipo": "acum.",
+          "hab": true,
+          "hab_tag": "(0-0)"
         }
       ],
       "habilitados": [
         {
-          "label": "CFC 3054",
+          "label": "CFC 3050",
           "tipo": "norm.",
           "hab_tag": "(0-0)"
         },
         {
-          "label": "BAL 3058",
+          "label": "BAL 3049",
           "tipo": "acum.",
           "hab_tag": "(0-0)"
         }
@@ -127,7 +96,7 @@
       "carga": "Coque",
       "faina": "F11",
       "operador": "ILP",
-      "hab": 12,
+      "hab": 14,
       "disponiveis": [
         {
           "label": "CFC 3019",
@@ -149,7 +118,7 @@
           "hab_tag": "(0-0)"
         },
         {
-          "label": "BAL 3047",
+          "label": "BAL 3029",
           "tipo": "norm.",
           "hab_tag": "(0-0)"
         }
@@ -172,6 +141,6 @@
     "total": 51,
     "periods": 8,
     "window_days": 7,
-    "updated_at": "31/12 10:38 BRT"
+    "updated_at": "31/12 10:51 BRT"
   }
 }

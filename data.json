@@ -1,19 +1,20 @@
 {
-  "updated_at": "31/12/2026 17:21 BRT",
-  "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.569 t no TallyBoard · até 2 turnos). Regras CCT 2025/2027 ativas.",
+  "updated_at": "31/12/2026 17:42 BRT",
+  "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.426 t no TallyBoard · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
-      "periodo": "31/12 19-01",
+      "periodo": "31/12 01-07",
       "navio": "PAIWAN FORTUNE",
       "carga": "Coque",
       "faina": "F12 · est.",
       "operador": "ILP",
-      "hab": 1,
+      "hab": 2,
       "disponiveis": [
         {
-          "label": "CFC 3002",
+          "label": "CFC 3053",
           "tipo": "acum.",
-          "hab": false
+          "hab": true,
+          "hab_tag": "(0-0)"
         },
         {
           "label": "BAL 3001",
@@ -23,8 +24,9 @@
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3053",
+          "tipo": "acum.",
+          "hab_tag": "(0-0)"
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -33,18 +35,17 @@
       ]
     },
     {
-      "periodo": "31/12 01-07",
+      "periodo": "01/01 07-13",
       "navio": "PAIWAN FORTUNE",
       "carga": "Coque",
       "faina": "F12 · est.",
       "operador": "ILP",
-      "hab": 3,
+      "hab": 0,
       "disponiveis": [
         {
-          "label": "CFC 3053",
+          "label": "CFC 3002",
           "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(0-0)"
+          "hab": false
         },
         {
           "label": "BAL 3046",
@@ -54,9 +55,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3053",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -81,6 +81,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "31/12 17:21 BRT"
+    "updated_at": "31/12 17:42 BRT"
   }
 }

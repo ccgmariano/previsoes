@@ -1,5 +1,5 @@
 {
-  "updated_at": "31/12/2026 09:56 BRT",
+  "updated_at": "31/12/2026 10:13 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -8,7 +8,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 7,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "BAL 3054",
@@ -30,13 +30,19 @@
         {
           "label": "CFP 3029",
           "tipo": "acum.",
-          "hab": false
+          "hab": true,
+          "hab_tag": "(0-0)"
         }
       ],
       "habilitados": [
         {
-          "label": "BAL 3051",
-          "tipo": "norm.",
+          "label": "BAL 3054",
+          "tipo": "acum.",
+          "hab_tag": "(0-0)"
+        },
+        {
+          "label": "CFP 3051",
+          "tipo": "acum.",
           "hab_tag": "(5-0)"
         },
         {
@@ -45,13 +51,9 @@
           "hab_tag": "(0-0)"
         },
         {
-          "label": "CFP 3058",
+          "label": "CFP 3057",
           "tipo": "acum.",
           "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
         }
       ]
     },
@@ -61,12 +63,13 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "GRANÉIS",
-      "hab": 7,
+      "hab": 10,
       "disponiveis": [
         {
           "label": "CFC 3019",
           "tipo": "acum.",
-          "hab": false
+          "hab": true,
+          "hab_tag": "(0-0)"
         },
         {
           "label": "BAL 3049",
@@ -76,12 +79,12 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3054",
-          "tipo": "norm.",
+          "label": "CFC 3019",
+          "tipo": "acum.",
           "hab_tag": "(0-0)"
         },
         {
-          "label": "BAL 3057",
+          "label": "BAL 3029",
           "tipo": "acum.",
           "hab_tag": "(0-0)"
         }
@@ -104,6 +107,6 @@
     "total": 51,
     "periods": 8,
     "window_days": 7,
-    "updated_at": "31/12 09:56 BRT"
+    "updated_at": "31/12 10:13 BRT"
   }
 }

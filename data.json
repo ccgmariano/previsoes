@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/12/2026 21:03 BRT",
+  "updated_at": "30/12/2026 22:04 BRT",
   "escala_note": "Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -8,7 +8,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 3,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "BAL 3053",
@@ -29,20 +29,20 @@
       ],
       "habilitados": [
         {
-          "label": "BAL 3058",
+          "label": "BAL 3009",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3044",
+          "tipo": "acum."
+        },
+        {
+          "label": "CFP 3055",
           "tipo": "norm."
         },
         {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
-        },
-        {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
-        },
-        {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
+          "label": "CFP 3020",
+          "tipo": "norm."
         }
       ]
     },
@@ -52,7 +52,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "GRANÉIS",
-      "hab": 3,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "CFC 3039",
@@ -65,12 +65,12 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3009",
+          "label": "CFC 3053",
           "tipo": "acum."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3016",
+          "tipo": "acum."
         }
       ]
     },
@@ -80,7 +80,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 4,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "BAL 3054",
@@ -102,11 +102,11 @@
       "habilitados": [
         {
           "label": "BAL 3051",
-          "tipo": "acum."
+          "tipo": "norm."
         },
         {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
+          "label": "CFP 3056",
+          "tipo": "acum."
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -124,7 +124,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "GRANÉIS",
-      "hab": 4,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "CFC 3005",
@@ -137,12 +137,12 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3057",
-          "tipo": "norm."
+          "label": "CFC 3058",
+          "tipo": "acum."
         },
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3057",
+          "tipo": "acum."
         }
       ]
     }
@@ -163,6 +163,6 @@
     "total": 51,
     "periods": 8,
     "window_days": 7,
-    "updated_at": "30/12 21:03 BRT"
+    "updated_at": "30/12 22:04 BRT"
   }
 }

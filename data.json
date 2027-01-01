@@ -1,107 +1,17 @@
 {
-  "updated_at": "01/01/2027 17:21 BRT",
-  "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.312 t no TallyBoard · até 2 turnos). Regras CCT 2025/2027 ativas.",
+  "updated_at": "01/01/2027 17:57 BRT",
+  "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.312 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
-    {
-      "periodo": "01/01 19-01",
-      "navio": "PAIWAN FORTUNE",
-      "carga": "Coque",
-      "faina": "F12 · est.",
-      "operador": "ILP",
-      "hab": 25,
-      "disponiveis": [
-        {
-          "label": "CFC 3053",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3039",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(12-0)"
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3053",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3039",
-          "tipo": "acum.",
-          "hab_tag": "(12-0)"
-        }
-      ]
-    },
-    {
-      "periodo": "01/01 19-01",
-      "navio": "INDONESIAN BULKER",
-      "carga": "Tora de Madeira",
-      "faina": "F5",
-      "operador": "ILP",
-      "hab": 25,
-      "disponiveis": [
-        {
-          "label": "BAL 3054",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(5-0)"
-        },
-        {
-          "label": "CFP 3046",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(5-0)"
-        },
-        {
-          "label": "CFP 3001",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(5-0)"
-        },
-        {
-          "label": "CFP 3016",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(5-0)"
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "BAL 3054",
-          "tipo": "acum.",
-          "hab_tag": "(5-0)"
-        },
-        {
-          "label": "CFP 3046",
-          "tipo": "acum.",
-          "hab_tag": "(5-0)"
-        },
-        {
-          "label": "CFP 3001",
-          "tipo": "acum.",
-          "hab_tag": "(5-0)"
-        },
-        {
-          "label": "CFP 3016",
-          "tipo": "acum.",
-          "hab_tag": "(5-0)"
-        }
-      ]
-    },
     {
       "periodo": "01/01 01-07",
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 18,
+      "hab": 17,
       "disponiveis": [
         {
-          "label": "BAL 3005",
+          "label": "BAL 3002",
           "tipo": "acum.",
           "hab": true,
           "hab_tag": "(5-0)"
@@ -119,7 +29,7 @@
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP 3010",
+          "label": "CFP 3004",
           "tipo": "acum.",
           "hab": true,
           "hab_tag": "(5-0)"
@@ -127,7 +37,7 @@
       ],
       "habilitados": [
         {
-          "label": "BAL 3005",
+          "label": "BAL 3002",
           "tipo": "acum.",
           "hab_tag": "(5-0)"
         },
@@ -142,7 +52,7 @@
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP 3010",
+          "label": "CFP 3004",
           "tipo": "acum.",
           "hab_tag": "(5-0)"
         }
@@ -154,15 +64,15 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "ILP",
-      "hab": 18,
+      "hab": 17,
       "disponiveis": [
         {
-          "label": "CFC 3002",
+          "label": "CFC 3009",
           "tipo": "acum.",
           "hab": false
         },
         {
-          "label": "BAL 3030",
+          "label": "BAL 3039",
           "tipo": "acum.",
           "hab": false
         }
@@ -183,13 +93,13 @@
     {
       "periodo": "01/01 01-07",
       "navio": "PAIWAN FORTUNE",
-      "carga": "Coque",
+      "carga": "Coque VP",
       "faina": "F11",
       "operador": "ILP",
-      "hab": 18,
+      "hab": 17,
       "disponiveis": [
         {
-          "label": "CFC 3009",
+          "label": "CFC 3011",
           "tipo": "norm.",
           "hab": false
         },
@@ -201,14 +111,46 @@
       ],
       "habilitados": [
         {
+          "label": "CFC 3029",
+          "tipo": "norm.",
+          "hab_tag": "(11-0)"
+        },
+        {
+          "label": "BAL 3051",
+          "tipo": "acum.",
+          "hab_tag": "(11-0)"
+        }
+      ]
+    },
+    {
+      "periodo": "02/01 07-13",
+      "navio": "PAIWAN FORTUNE",
+      "carga": "Coque VP",
+      "faina": "F11 · est.",
+      "operador": "ILP",
+      "hab": 5,
+      "disponiveis": [
+        {
           "label": "CFC 3020",
           "tipo": "norm.",
-          "hab_tag": "(0-0)"
+          "hab": false
         },
         {
           "label": "BAL 3029",
           "tipo": "acum.",
-          "hab_tag": "(11-0)"
+          "hab": false
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3057",
+          "tipo": "volta",
+          "hab_tag": "(0-0)"
+        },
+        {
+          "label": "BAL 3058",
+          "tipo": "acum.",
+          "hab_tag": "(0-0)"
         }
       ]
     },
@@ -221,12 +163,7 @@
       "hab": 5,
       "disponiveis": [
         {
-          "label": "BAL 3011",
-          "tipo": "acum.",
-          "hab": false
-        },
-        {
-          "label": "CFP 3004",
+          "label": "BAL 3005",
           "tipo": "acum.",
           "hab": false
         },
@@ -239,28 +176,30 @@
           "label": "CFP 3050",
           "tipo": "acum.",
           "hab": false
+        },
+        {
+          "label": "CFP 3030",
+          "tipo": "acum.",
+          "hab": false
         }
       ],
       "habilitados": [
         {
-          "label": "BAL 3051",
-          "tipo": "norm.",
-          "hab_tag": "(5-0)"
-        },
-        {
-          "label": "CFP 3058",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP 3056",
+          "label": "BAL 3056",
           "tipo": "norm.",
           "hab_tag": "(0-0)"
         },
         {
-          "label": "CFP 3057",
-          "tipo": "norm.",
-          "hab_tag": "(0-0)"
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
         }
       ]
     },
@@ -273,23 +212,23 @@
       "hab": 2,
       "disponiveis": [
         {
-          "label": "BAL 3053",
+          "label": "BAL 3054",
+          "tipo": "acum.",
+          "hab": false
+        },
+        {
+          "label": "CFP 3053",
           "tipo": "acum.",
           "hab": true,
           "hab_tag": "(0-0)"
         },
         {
-          "label": "CFP 3039",
+          "label": "CFP 3010",
           "tipo": "acum.",
           "hab": false
         },
         {
-          "label": "CFP 3054",
-          "tipo": "acum.",
-          "hab": false
-        },
-        {
-          "label": "CFP 3029",
+          "label": "CFP 3041",
           "tipo": "acum.",
           "hab": false
         }
@@ -299,6 +238,54 @@
           "label": "BAL 3053",
           "tipo": "acum.",
           "hab_tag": "(0-0)"
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "02/01 19-01",
+      "navio": "INDONESIAN BULKER",
+      "carga": "Tora de Madeira",
+      "faina": "F5",
+      "operador": "ILP",
+      "hab": 0,
+      "disponiveis": [
+        {
+          "label": "BAL 3011",
+          "tipo": "acum.",
+          "hab": false
+        },
+        {
+          "label": "CFP 3039",
+          "tipo": "acum.",
+          "hab": false
+        },
+        {
+          "label": "CFP 3002",
+          "tipo": "acum.",
+          "hab": false
+        },
+        {
+          "label": "CFP 3021",
+          "tipo": "acum.",
+          "hab": false
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -331,6 +318,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "01/01 17:21 BRT"
+    "updated_at": "01/01 17:57 BRT"
   }
 }

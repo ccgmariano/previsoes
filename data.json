@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/01/2027 15:07 BRT",
+  "updated_at": "01/01/2027 15:27 BRT",
   "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.312 t no TallyBoard · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -131,10 +131,16 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "BAL 3005",
+          "tipo": "acum.",
+          "hab": true,
+          "hab_tag": "(5-0)"
+        },
+        {
+          "label": "CFP 3004",
           "tipo": "acum.",
           "hab": true,
           "hab_tag": "(5-0)"
@@ -148,17 +154,16 @@
           "label": "CFP 3021",
           "tipo": "acum.",
           "hab": false
-        },
-        {
-          "label": "CFP 3029",
-          "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(5-0)"
         }
       ],
       "habilitados": [
         {
           "label": "BAL 3005",
+          "tipo": "acum.",
+          "hab_tag": "(5-0)"
+        },
+        {
+          "label": "CFP 3004",
           "tipo": "acum.",
           "hab_tag": "(5-0)"
         },
@@ -171,10 +176,6 @@
           "label": "CFP 3056",
           "tipo": "norm.",
           "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
         }
       ]
     },
@@ -184,10 +185,10 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "ILP",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
-          "label": "CFC 3004",
+          "label": "CFC 3009",
           "tipo": "acum.",
           "hab": false
         },
@@ -216,7 +217,7 @@
       "carga": "Coque",
       "faina": "F11",
       "operador": "ILP",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3050",
@@ -256,12 +257,12 @@
           "hab": false
         },
         {
-          "label": "CFP 3030",
+          "label": "CFP 3029",
           "tipo": "acum.",
           "hab": false
         },
         {
-          "label": "CFP 3009",
+          "label": "CFP 3030",
           "tipo": "acum.",
           "hab": false
         },
@@ -357,6 +358,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "01/01 15:07 BRT"
+    "updated_at": "01/01 15:27 BRT"
   }
 }

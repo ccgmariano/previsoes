@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/01/2027 09:56 BRT",
+  "updated_at": "01/01/2027 10:12 BRT",
   "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.312 t no TallyBoard · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -8,7 +8,7 @@
       "carga": "Coque",
       "faina": "F12 · est.",
       "operador": "ILP",
-      "hab": 0,
+      "hab": 1,
       "disponiveis": [
         {
           "label": "CFC 3053",
@@ -23,8 +23,9 @@
       ],
       "habilitados": [
         {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
+          "label": "CFC 3057",
+          "tipo": "norm.",
+          "hab_tag": "(0-0)"
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -38,7 +39,7 @@
       "carga": "Coque",
       "faina": "F12 · est.",
       "operador": "ILP",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3002",
@@ -81,6 +82,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "01/01 09:56 BRT"
+    "updated_at": "01/01 10:12 BRT"
   }
 }

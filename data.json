@@ -1,48 +1,17 @@
 {
-  "updated_at": "01/01/2027 11:21 BRT",
+  "updated_at": "01/01/2027 14:01 BRT",
   "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.312 t no TallyBoard · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
-    {
-      "periodo": "01/01 13-19",
-      "navio": "PAIWAN FORTUNE",
-      "carga": "Coque",
-      "faina": "F12 · est.",
-      "operador": "ILP",
-      "hab": 1,
-      "disponiveis": [
-        {
-          "label": "CFC 3053",
-          "tipo": "acum.",
-          "hab": false
-        },
-        {
-          "label": "BAL 3001",
-          "tipo": "acum.",
-          "hab": false
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3057",
-          "tipo": "norm.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
     {
       "periodo": "01/01 19-01",
       "navio": "PAIWAN FORTUNE",
       "carga": "Coque",
       "faina": "F12 · est.",
       "operador": "ILP",
-      "hab": 9,
+      "hab": 14,
       "disponiveis": [
         {
-          "label": "CFC 3002",
+          "label": "CFC 3053",
           "tipo": "acum.",
           "hab": true,
           "hab_tag": "(0-0)"
@@ -55,7 +24,39 @@
       ],
       "habilitados": [
         {
+          "label": "CFC 3053",
+          "tipo": "acum.",
+          "hab_tag": "(0-0)"
+        },
+        {
+          "label": "BAL 3002",
+          "tipo": "acum.",
+          "hab_tag": "(0-0)"
+        }
+      ]
+    },
+    {
+      "periodo": "01/01 01-07",
+      "navio": "PAIWAN FORTUNE",
+      "carga": "Coque",
+      "faina": "F12 · est.",
+      "operador": "ILP",
+      "hab": 10,
+      "disponiveis": [
+        {
           "label": "CFC 3002",
+          "tipo": "acum.",
+          "hab": false
+        },
+        {
+          "label": "BAL 3001",
+          "tipo": "acum.",
+          "hab": false
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3020",
           "tipo": "acum.",
           "hab_tag": "(0-0)"
         },
@@ -83,6 +84,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "01/01 11:21 BRT"
+    "updated_at": "01/01 14:01 BRT"
   }
 }

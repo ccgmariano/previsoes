@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/01/2027 15:58 BRT",
+  "updated_at": "01/01/2027 16:14 BRT",
   "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.312 t no TallyBoard · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -8,7 +8,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 16,
+      "hab": 17,
       "disponiveis": [
         {
           "label": "BAL 3054",
@@ -64,7 +64,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "ILP",
-      "hab": 16,
+      "hab": 17,
       "disponiveis": [
         {
           "label": "CFC 3053",
@@ -85,9 +85,9 @@
           "hab_tag": "(0-0)"
         },
         {
-          "label": "BAL 3041",
-          "tipo": "norm.",
-          "hab_tag": "(0-0)"
+          "label": "BAL 3039",
+          "tipo": "acum.",
+          "hab_tag": "(12-0)"
         }
       ]
     },
@@ -97,7 +97,7 @@
       "carga": "Coque",
       "faina": "F11",
       "operador": "ILP",
-      "hab": 16,
+      "hab": 17,
       "disponiveis": [
         {
           "label": "CFC 3049",
@@ -173,8 +173,8 @@
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP 3056",
-          "tipo": "norm.",
+          "label": "CFP 3058",
+          "tipo": "acum.",
           "hab_tag": "(0-0)"
         }
       ]
@@ -200,8 +200,8 @@
       ],
       "habilitados": [
         {
-          "label": "CFC 3058",
-          "tipo": "acum.",
+          "label": "CFC 3041",
+          "tipo": "norm.",
           "hab_tag": "(0-0)"
         },
         {
@@ -274,8 +274,9 @@
       ],
       "habilitados": [
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3056",
+          "tipo": "norm.",
+          "hab_tag": "(0-0)"
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -358,6 +359,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "01/01 15:58 BRT"
+    "updated_at": "01/01 16:14 BRT"
   }
 }

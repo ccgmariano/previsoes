@@ -1,6 +1,6 @@
 {
-  "updated_at": "02/01/2027 05:01 BRT",
-  "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 12.955 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 30.558 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
+  "updated_at": "02/01/2027 05:11 BRT",
+  "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 12.573 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 30.236 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "02/01 07-13",
@@ -8,7 +8,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 14,
+      "hab": 13,
       "disponiveis": [
         {
           "label": "BAL 3005",
@@ -46,12 +46,12 @@
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP 3011",
+          "label": "CFP 3020",
           "tipo": "acum.",
           "hab_tag": "(0-0)"
         },
         {
-          "label": "CFP 3020",
+          "label": "CFP 3058",
           "tipo": "acum.",
           "hab_tag": "(0-0)"
         }
@@ -63,7 +63,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "ILP",
-      "hab": 14,
+      "hab": 13,
       "disponiveis": [
         {
           "label": "CFC 3039",
@@ -74,8 +74,7 @@
         {
           "label": "BAL 3045",
           "tipo": "norm.",
-          "hab": true,
-          "hab_tag": "(0-bal)"
+          "hab": false
         }
       ],
       "habilitados": [
@@ -85,9 +84,9 @@
           "hab_tag": "(0-0)"
         },
         {
-          "label": "BAL 3045",
+          "label": "BAL 3011",
           "tipo": "norm.",
-          "hab_tag": "(0-bal)"
+          "hab_tag": "(0-0)"
         }
       ]
     },
@@ -97,7 +96,7 @@
       "carga": "Coque VP",
       "faina": "F11",
       "operador": "ILP",
-      "hab": 14,
+      "hab": 13,
       "disponiveis": [
         {
           "label": "CFC 3031",
@@ -220,9 +219,9 @@
       ],
       "habilitados": [
         {
-          "label": "BAL 3058",
+          "label": "BAL 3045",
           "tipo": "norm.",
-          "hab_tag": "(0-0)"
+          "hab_tag": "(0-bal)"
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -384,12 +383,13 @@
       "habilitados": [
         {
           "label": "BAL 3051",
-          "tipo": "acum.",
+          "tipo": "norm.",
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
+          "label": "CFP 3058",
+          "tipo": "acum.",
+          "hab_tag": "(0-0)"
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -418,6 +418,6 @@
     "total": 83,
     "periods": 12,
     "window_days": 7,
-    "updated_at": "02/01 05:01 BRT"
+    "updated_at": "02/01 05:11 BRT"
   }
 }

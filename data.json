@@ -1,5 +1,5 @@
 {
-  "updated_at": "02/01/2027 04:33 BRT",
+  "updated_at": "02/01/2027 05:01 BRT",
   "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 12.955 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 30.558 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -276,7 +276,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "BAL 3019",
@@ -286,7 +286,8 @@
         {
           "label": "CFP 3002",
           "tipo": "acum.",
-          "hab": false
+          "hab": true,
+          "hab_tag": "(5-0)"
         },
         {
           "label": "CFP 3021",
@@ -307,8 +308,9 @@
           "hab_tag": "(0-0)"
         },
         {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
+          "label": "CFP 3002",
+          "tipo": "acum.",
+          "hab_tag": "(5-0)"
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -326,7 +328,7 @@
       "carga": "Contêiner",
       "faina": "F6",
       "operador": "TECON",
-      "hab": 8,
+      "hab": 9,
       "disponiveis": [
         {
           "label": "PLCa 3030",
@@ -416,6 +418,6 @@
     "total": 83,
     "periods": 12,
     "window_days": 7,
-    "updated_at": "02/01 04:33 BRT"
+    "updated_at": "02/01 05:01 BRT"
   }
 }

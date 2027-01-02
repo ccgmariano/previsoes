@@ -1,5 +1,5 @@
 {
-  "updated_at": "02/01/2027 15:01 BRT",
+  "updated_at": "02/01/2027 15:21 BRT",
   "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 8.572 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 28.584 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -8,7 +8,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12 · est.",
       "operador": "ILP",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3049",
@@ -38,7 +38,7 @@
       "carga": "Coque VP",
       "faina": "F11 · est.",
       "operador": "ILP",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "CFC 3021",
@@ -70,12 +70,13 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "BAL 3019",
           "tipo": "acum.",
-          "hab": false
+          "hab": true,
+          "hab_tag": "(5-0)"
         },
         {
           "label": "CFP 3002",
@@ -98,8 +99,8 @@
       ],
       "habilitados": [
         {
-          "label": "BAL 3041",
-          "tipo": "norm.",
+          "label": "BAL 3019",
+          "tipo": "acum.",
           "hab_tag": "(5-0)"
         },
         {
@@ -113,8 +114,9 @@
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
+          "label": "CFP 3041",
+          "tipo": "acum.",
+          "hab_tag": "(5-0)"
         }
       ]
     },
@@ -124,7 +126,7 @@
       "carga": "Contêiner",
       "faina": "F6",
       "operador": "TECON",
-      "hab": 6,
+      "hab": 7,
       "disponiveis": [
         {
           "label": "PLCa 3030",
@@ -285,6 +287,6 @@
     "total": 91,
     "periods": 13,
     "window_days": 7,
-    "updated_at": "02/01 15:01 BRT"
+    "updated_at": "02/01 15:21 BRT"
   }
 }

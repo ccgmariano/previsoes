@@ -532,6 +532,40 @@
       display: none;
     }
 
+    .legend-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.74rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .legend-title {
+      font-size: 0.67rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #a9b8cc;
+    }
+
+    .legend-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .legend-row strong {
+      color: #d6e2f0;
+      font-weight: 600;
+    }
+
     /* Desktop enhancements */
     @media (min-width: 860px) {
       body {
@@ -624,6 +658,27 @@
       </div>
 
       <div class="note" id="escala-note"></div>
+
+      <div class="legend-box" aria-label="Legenda da previsão">
+        <div class="legend-title">Legenda</div>
+        <div class="legend-row">
+          <span class="code">3051<span class="hab-choice">(5-0)</span></span>
+          <span><strong>Branco:</strong> já habilitado no OGMO (em azul, a opção escolhida: <strong>0-0</strong> geral, <strong>5-0</strong> faina 5, <strong>0-bal</strong> balança).</span>
+        </div>
+        <div class="legend-row">
+          <span class="code unhab">3031</span>
+          <span><strong>Amarelo:</strong> disponível (branco na pintura), mas ainda não habilitado.</span>
+        </div>
+        <div class="legend-row">
+          <span class="tag acum">acum.</span><span>Acumulado</span>
+          <span class="tag norm">norm.</span><span>Rodízio normal</span>
+          <span class="tag norm">volta</span><span>Volta (fainas 8, 10, 11 e 13)</span>
+        </div>
+        <div class="legend-row">
+          <span class="faina-tag">F11 · est.</span>
+          <span><strong>est.:</strong> requisição estimada (ainda não publicada no OGMO) para navio em operação com saldo a realizar.</span>
+        </div>
+      </div>
     </section>
 
     <section>

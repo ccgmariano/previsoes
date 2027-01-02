@@ -1,6 +1,6 @@
 {
-  "updated_at": "01/01/2027 22:05 BRT",
-  "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 31.976 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
+  "updated_at": "01/01/2027 23:06 BRT",
+  "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 31.474 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "02/01 07-13",
@@ -8,7 +8,7 @@
       "carga": "Coque VP",
       "faina": "F11 · est.",
       "operador": "ILP",
-      "hab": 9,
+      "hab": 12,
       "disponiveis": [
         {
           "label": "CFC 3031",
@@ -40,7 +40,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 9,
+      "hab": 12,
       "disponiveis": [
         {
           "label": "BAL 3005",
@@ -72,18 +72,18 @@
           "hab_tag": "(0-0)"
         },
         {
+          "label": "CFP 3055",
+          "tipo": "acum.",
+          "hab_tag": "(5-0)"
+        },
+        {
+          "label": "CFP 3011",
+          "tipo": "acum.",
+          "hab_tag": "(0-0)"
+        },
+        {
           "label": "CFP 3020",
           "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP 3058",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "CFP 3056",
-          "tipo": "norm.",
           "hab_tag": "(0-0)"
         }
       ]
@@ -94,7 +94,7 @@
       "carga": "Coque VP",
       "faina": "F11 · est.",
       "operador": "ILP",
-      "hab": 6,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "CFC 3016",
@@ -126,7 +126,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 6,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "BAL 3011",
@@ -141,7 +141,8 @@
         {
           "label": "CFP 3055",
           "tipo": "acum.",
-          "hab": false
+          "hab": true,
+          "hab_tag": "(5-0)"
         },
         {
           "label": "CFP 3020",
@@ -152,8 +153,9 @@
       ],
       "habilitados": [
         {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
+          "label": "BAL 3045",
+          "tipo": "norm.",
+          "hab_tag": "(0-bal)"
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -175,7 +177,7 @@
       "carga": "Contêiner",
       "faina": "F6",
       "operador": "TECON",
-      "hab": 6,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "PLCa 3052",
@@ -195,8 +197,9 @@
           "hab_tag": "(0-0)"
         },
         {
-          "label": "PLCa [EM BRANCO]",
-          "tipo": ""
+          "label": "PLCa 3058",
+          "tipo": "norm.",
+          "hab_tag": "(0-0)"
         }
       ]
     },
@@ -206,7 +209,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "BAL 3019",
@@ -256,7 +259,7 @@
       "carga": "Contêiner",
       "faina": "F6",
       "operador": "TECON",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "PLCa 3030",
@@ -312,13 +315,12 @@
       "habilitados": [
         {
           "label": "BAL 3051",
-          "tipo": "acum.",
+          "tipo": "norm.",
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP 3058",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
+          "label": "CFP [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -347,6 +349,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "01/01 22:05 BRT"
+    "updated_at": "01/01 23:06 BRT"
   }
 }

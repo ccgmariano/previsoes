@@ -1,6 +1,6 @@
 {
-  "updated_at": "02/01/2027 18:11 BRT",
-  "escala_note": "Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · 1 turno). Projeção est. ILP (PAIWAN FORTUNE: saldo 28.050 t no TallyBoard · F11 · 1 turno). Regras CCT 2025/2027 ativas.",
+  "updated_at": "02/01/2027 18:14 BRT",
+  "escala_note": "Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · 1 turno). Projeção est. ILP (PAIWAN FORTUNE: saldo 27.908 t no TallyBoard · F11 · 1 turno). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "02/01 01-07",
@@ -8,7 +8,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "BAL 3011",
@@ -63,7 +63,7 @@
       "carga": "Farelo de Milho",
       "faina": "F12",
       "operador": "ILP",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3052",
@@ -94,7 +94,7 @@
       "carga": "Coque VP",
       "faina": "F11",
       "operador": "ILP",
-      "hab": 10,
+      "hab": 11,
       "disponiveis": [
         {
           "label": "CFC 3039",
@@ -295,6 +295,6 @@
     "total": 91,
     "periods": 13,
     "window_days": 7,
-    "updated_at": "02/01 18:11 BRT"
+    "updated_at": "02/01 18:14 BRT"
   }
 }

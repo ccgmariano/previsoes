@@ -1,5 +1,5 @@
 {
-  "updated_at": "02/01/2027 18:08 BRT",
+  "updated_at": "02/01/2027 18:11 BRT",
   "escala_note": "Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · 1 turno). Projeção est. ILP (PAIWAN FORTUNE: saldo 28.050 t no TallyBoard · F11 · 1 turno). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
@@ -295,6 +295,6 @@
     "total": 91,
     "periods": 13,
     "window_days": 7,
-    "updated_at": "02/01 18:08 BRT"
+    "updated_at": "02/01 18:11 BRT"
   }
 }

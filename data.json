@@ -1,6 +1,6 @@
 {
-  "updated_at": "01/01/2027 21:03 BRT",
-  "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 32.152 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
+  "updated_at": "01/01/2027 22:05 BRT",
+  "escala_note": "Projeção est. ILP (PAIWAN FORTUNE: saldo 31.976 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "02/01 07-13",
@@ -347,6 +347,6 @@
     "total": 69,
     "periods": 10,
     "window_days": 7,
-    "updated_at": "01/01 21:03 BRT"
+    "updated_at": "01/01 22:05 BRT"
   }
 }

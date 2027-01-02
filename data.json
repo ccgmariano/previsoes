@@ -1,6 +1,6 @@
 {
-  "updated_at": "02/01/2027 01:59 BRT",
-  "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 14.049 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 30.788 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
+  "updated_at": "02/01/2027 04:33 BRT",
+  "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 12.955 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 30.558 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "02/01 07-13",
@@ -126,37 +126,6 @@
     },
     {
       "periodo": "02/01 13-19",
-      "navio": "PAIWAN FORTUNE",
-      "carga": "Coque VP",
-      "faina": "F11 · est.",
-      "operador": "ILP",
-      "hab": 10,
-      "disponiveis": [
-        {
-          "label": "CFC 3016",
-          "tipo": "acum.",
-          "hab": false
-        },
-        {
-          "label": "BAL 3010",
-          "tipo": "acum.",
-          "hab": false
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3046",
-          "tipo": "norm.",
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "02/01 13-19",
       "navio": "OLYMPIA LOGGER",
       "carga": "Farelo de Milho",
       "faina": "F12 · est.",
@@ -179,6 +148,37 @@
         {
           "label": "CFC 3053",
           "tipo": "acum.",
+          "hab_tag": "(0-0)"
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
+    {
+      "periodo": "02/01 13-19",
+      "navio": "PAIWAN FORTUNE",
+      "carga": "Coque VP",
+      "faina": "F11 · est.",
+      "operador": "ILP",
+      "hab": 10,
+      "disponiveis": [
+        {
+          "label": "CFC 3016",
+          "tipo": "acum.",
+          "hab": false
+        },
+        {
+          "label": "BAL 3010",
+          "tipo": "acum.",
+          "hab": false
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3046",
+          "tipo": "norm.",
           "hab_tag": "(0-0)"
         },
         {
@@ -276,7 +276,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "BAL 3019",
@@ -326,7 +326,7 @@
       "carga": "Contêiner",
       "faina": "F6",
       "operador": "TECON",
-      "hab": 7,
+      "hab": 8,
       "disponiveis": [
         {
           "label": "PLCa 3030",
@@ -356,7 +356,7 @@
       "carga": "Tora de Madeira",
       "faina": "F5",
       "operador": "ILP",
-      "hab": 5,
+      "hab": 6,
       "disponiveis": [
         {
           "label": "BAL 3011",
@@ -416,6 +416,6 @@
     "total": 83,
     "periods": 12,
     "window_days": 7,
-    "updated_at": "02/01 01:59 BRT"
+    "updated_at": "02/01 04:33 BRT"
   }
 }

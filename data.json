@@ -1,7 +1,37 @@
 {
-  "updated_at": "02/01/2027 17:13 BRT",
+  "updated_at": "02/01/2027 17:16 BRT",
   "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 7.443 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 28.100 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
+    {
+      "periodo": "02/01 19-01",
+      "navio": "OLYMPIA LOGGER",
+      "carga": "Farelo de Milho",
+      "faina": "F12 · est.",
+      "operador": "ILP",
+      "hab": 7,
+      "disponiveis": [
+        {
+          "label": "CFC 3049",
+          "tipo": "acum.",
+          "hab": false
+        },
+        {
+          "label": "BAL 3031",
+          "tipo": "norm.",
+          "hab": false
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
+        }
+      ]
+    },
     {
       "periodo": "02/01 19-01",
       "navio": "INDONESIAN BULKER",
@@ -55,36 +85,6 @@
           "label": "CFP 3041",
           "tipo": "acum.",
           "hab_tag": "(5-0)"
-        }
-      ]
-    },
-    {
-      "periodo": "02/01 19-01",
-      "navio": "OLYMPIA LOGGER",
-      "carga": "Farelo de Milho",
-      "faina": "F12",
-      "operador": "ILP",
-      "hab": 7,
-      "disponiveis": [
-        {
-          "label": "CFC 3049",
-          "tipo": "acum.",
-          "hab": false
-        },
-        {
-          "label": "BAL 3031",
-          "tipo": "norm.",
-          "hab": false
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC [EM BRANCO]",
-          "tipo": ""
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
         }
       ]
     },
@@ -383,6 +383,6 @@
     "total": 91,
     "periods": 13,
     "window_days": 7,
-    "updated_at": "02/01 17:13 BRT"
+    "updated_at": "02/01 17:16 BRT"
   }
 }

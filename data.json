@@ -1,6 +1,6 @@
 {
-  "updated_at": "02/01/2027 14:31 BRT",
-  "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 8.671 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 28.925 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
+  "updated_at": "02/01/2027 15:01 BRT",
+  "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 8.572 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 28.584 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "02/01 19-01",
@@ -11,22 +11,20 @@
       "hab": 6,
       "disponiveis": [
         {
-          "label": "CFC 3041",
+          "label": "CFC 3049",
           "tipo": "acum.",
-          "hab": true,
-          "hab_tag": "(0-0)"
+          "hab": false
         },
         {
-          "label": "BAL 3049",
-          "tipo": "acum.",
+          "label": "BAL 3031",
+          "tipo": "norm.",
           "hab": false
         }
       ],
       "habilitados": [
         {
-          "label": "CFC 3041",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
+          "label": "CFC [EM BRANCO]",
+          "tipo": ""
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -92,25 +90,27 @@
           "hab_tag": "(5-0)"
         },
         {
-          "label": "CFP 3047",
-          "tipo": "norm.",
-          "hab": false
+          "label": "CFP 3041",
+          "tipo": "acum.",
+          "hab": true,
+          "hab_tag": "(5-0)"
         }
       ],
       "habilitados": [
         {
-          "label": "BAL 3002",
+          "label": "BAL 3041",
           "tipo": "norm.",
+          "hab_tag": "(5-0)"
+        },
+        {
+          "label": "CFP 3002",
+          "tipo": "acum.",
           "hab_tag": "(5-0)"
         },
         {
           "label": "CFP 3029",
           "tipo": "acum.",
           "hab_tag": "(5-0)"
-        },
-        {
-          "label": "CFP [EM BRANCO]",
-          "tipo": ""
         },
         {
           "label": "CFP [EM BRANCO]",
@@ -285,6 +285,6 @@
     "total": 91,
     "periods": 13,
     "window_days": 7,
-    "updated_at": "02/01 14:31 BRT"
+    "updated_at": "02/01 15:01 BRT"
   }
 }

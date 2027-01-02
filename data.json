@@ -344,11 +344,11 @@
     }
   ],
   "acertos": {
-    "pct": 92.8,
-    "hits": 64,
-    "total": 69,
-    "periods": 10,
+    "pct": 90.4,
+    "hits": 75,
+    "total": 83,
+    "periods": 12,
     "window_days": 7,
-    "updated_at": "01/01 23:06 BRT"
+    "updated_at": "02/01 00:36 BRT"
   }
 }

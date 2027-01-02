@@ -256,5 +256,8 @@
     "periods": 13,
     "window_days": 7,
     "updated_at": "02/01 06:10 BRT"
-  }
+  },
+  "status_alertas": [
+    "Portal OGMO desconectado ou fora do ar — aguardando reconexão (exibindo última previsão válida)."
+  ]
 }

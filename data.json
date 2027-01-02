@@ -1,6 +1,6 @@
 {
-  "updated_at": "02/01/2027 15:52 BRT",
-  "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 8.111 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 28.509 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
+  "updated_at": "02/01/2027 16:08 BRT",
+  "escala_note": "Projeção est. ILP (INDONESIAN BULKER: saldo 7.973 t no TallyBoard · F5 · até 2 turnos). Projeção est. ILP (OLYMPIA LOGGER: saldo 15.923 t no TallyBoard · F12 · até 2 turnos). Projeção est. ILP (PAIWAN FORTUNE: saldo 28.509 t no TallyBoard · F11 · até 2 turnos). Regras CCT 2025/2027 ativas.",
   "escala": [
     {
       "periodo": "02/01 19-01",
@@ -25,38 +25,6 @@
         {
           "label": "CFC [EM BRANCO]",
           "tipo": ""
-        },
-        {
-          "label": "BAL [EM BRANCO]",
-          "tipo": ""
-        }
-      ]
-    },
-    {
-      "periodo": "02/01 19-01",
-      "navio": "PAIWAN FORTUNE",
-      "carga": "Coque VP",
-      "faina": "F11 · est.",
-      "operador": "ILP",
-      "hab": 7,
-      "disponiveis": [
-        {
-          "label": "CFC 3021",
-          "tipo": "volta",
-          "hab": true,
-          "hab_tag": "(0-0)"
-        },
-        {
-          "label": "BAL 3009",
-          "tipo": "norm.",
-          "hab": false
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3021",
-          "tipo": "volta",
-          "hab_tag": "(0-0)"
         },
         {
           "label": "BAL [EM BRANCO]",
@@ -117,6 +85,38 @@
           "label": "CFP 3041",
           "tipo": "acum.",
           "hab_tag": "(5-0)"
+        }
+      ]
+    },
+    {
+      "periodo": "02/01 19-01",
+      "navio": "PAIWAN FORTUNE",
+      "carga": "Coque VP",
+      "faina": "F11",
+      "operador": "ILP",
+      "hab": 7,
+      "disponiveis": [
+        {
+          "label": "CFC 3021",
+          "tipo": "volta",
+          "hab": true,
+          "hab_tag": "(0-0)"
+        },
+        {
+          "label": "BAL 3009",
+          "tipo": "norm.",
+          "hab": false
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3021",
+          "tipo": "volta",
+          "hab_tag": "(0-0)"
+        },
+        {
+          "label": "BAL [EM BRANCO]",
+          "tipo": ""
         }
       ]
     },
@@ -187,39 +187,6 @@
     },
     {
       "periodo": "02/01 01-07",
-      "navio": "PAIWAN FORTUNE",
-      "carga": "Coque VP",
-      "faina": "F11 · est.",
-      "operador": "ILP",
-      "hab": 10,
-      "disponiveis": [
-        {
-          "label": "CFC 3039",
-          "tipo": "volta",
-          "hab": false
-        },
-        {
-          "label": "BAL 3051",
-          "tipo": "volta",
-          "hab": true,
-          "hab_tag": "(11-0)"
-        }
-      ],
-      "habilitados": [
-        {
-          "label": "CFC 3051",
-          "tipo": "norm.",
-          "hab_tag": "(11-0)"
-        },
-        {
-          "label": "BAL 3057",
-          "tipo": "acum.",
-          "hab_tag": "(0-0)"
-        }
-      ]
-    },
-    {
-      "periodo": "02/01 01-07",
       "navio": "INDONESIAN BULKER",
       "carga": "Tora de Madeira",
       "faina": "F5",
@@ -269,6 +236,39 @@
           "tipo": ""
         }
       ]
+    },
+    {
+      "periodo": "02/01 01-07",
+      "navio": "PAIWAN FORTUNE",
+      "carga": "Coque VP",
+      "faina": "F11",
+      "operador": "ILP",
+      "hab": 10,
+      "disponiveis": [
+        {
+          "label": "CFC 3039",
+          "tipo": "volta",
+          "hab": false
+        },
+        {
+          "label": "BAL 3051",
+          "tipo": "volta",
+          "hab": true,
+          "hab_tag": "(11-0)"
+        }
+      ],
+      "habilitados": [
+        {
+          "label": "CFC 3051",
+          "tipo": "norm.",
+          "hab_tag": "(11-0)"
+        },
+        {
+          "label": "BAL 3057",
+          "tipo": "acum.",
+          "hab_tag": "(0-0)"
+        }
+      ]
     }
   ],
   "chegadas_note": "",
@@ -287,6 +287,6 @@
     "total": 91,
     "periods": 13,
     "window_days": 7,
-    "updated_at": "02/01 15:52 BRT"
+    "updated_at": "02/01 16:08 BRT"
   }
 }
